@@ -1,84 +1,20 @@
+import argparse
 import json
-import sys
+from itertools import islice
+from time import sleep
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
-from itertools import islice
-from time import sleep
+
 
 def descargar(url):
-    solicitud = Request(url, headers={"User-Agent": "CatalogoRepuestos/0.1"})
+    solicitud = Request(
+        url,
+        headers={"User-Agent": "CatalogoRepuestos/0.1"},
+    )
     with urlopen(solicitud, timeout=15) as respuesta:
         return respuesta.read()
 
-
-def extraer_muestra(url_tienda):
-    indice = ElementTree.fromstring(descargar(urljoin(url_tienda, "/sitemap.xml")))
-
-    sitemap_productos = next(
-        (loc.text for loc in indice.findall("{*}sitemap/{*}loc")
-         if loc.text and "sitemap_products" in urlsplit(loc.text).path),
-        None,
-    )
-    if not sitemap_productos:
-        raise ValueError("El índice no mostró un sitemap de productos.")
-
-    mapa = ElementTree.fromstring(descargar(sitemap_productos))
-    ficha = next(
-        (loc.text for loc in mapa.findall("{*}url/{*}loc")
-         if loc.text and "/products/" in urlsplit(loc.text).path),
-        None,
-    )
-    if not ficha:
-        raise ValueError("El sitemap no mostró fichas de productos.")
-
-    partes = urlsplit(ficha)
-    endpoint = partes._replace(
-        path=partes.path.rstrip("/") + ".js", query="", fragment=""
-    ).geturl()
-    producto = json.loads(descargar(endpoint))
-
-    return {
-        "nombre": producto["title"],
-        "url": ficha,
-        "variantes": [
-            {
-                "sku": variante.get("sku"),
-                "precio_crudo": variante.get("price"),
-                "disponible": variante.get("available"),
-                "precio": variante["price"] // 100 if variante.get("price") is not None else None,
-                "moneda": "CLP",  # Verificado para esta prueba en Oparts.
-            }
-            for variante in producto["variants"]
-        ],
-    }
-def extraer_producto(ficha):
-    partes = urlsplit(ficha)
-    endpoint = partes._replace(
-        path=partes.path.rstrip("/") + ".js",
-        query="",
-        fragment="",
-    ).geturl()
-    producto = json.loads(descargar(endpoint))
-
-    return {
-        "nombre": producto["title"],
-        "url": ficha,
-        "variantes": [
-            {
-                "sku": variante.get("sku"),
-                "precio_crudo": variante.get("price"),
-                "precio": (
-                    variante["price"] // 100
-                    if variante.get("price") is not None
-                    else None
-                ),
-                "moneda": "CLP",  # Para esta prueba en Oparts.
-                "disponible": variante.get("available"),
-            }
-            for variante in producto["variants"]
-        ],
-    }
 
 def listar_fichas(url_tienda):
     indice = ElementTree.fromstring(
@@ -97,9 +33,45 @@ def listar_fichas(url_tienda):
             if "/products/" in urlsplit(ficha).path and ficha not in vistas:
                 vistas.add(ficha)
                 yield ficha
-if __name__ == "__main__":
+
+
+def extraer_producto(ficha):
+    partes = urlsplit(ficha)
+    endpoint = partes._replace(
+        path=partes.path.rstrip("/") + ".js",
+        query="",
+        fragment="",
+    ).geturl()
+
+    producto = json.loads(descargar(endpoint))
+    variantes = []
+
+    for variante in producto["variants"]:
+        precio_crudo = variante.get("price")
+        variantes.append({
+            "id_variante": str(variante["id"]),
+            "sku": variante.get("sku") or None,
+            "precio_crudo": precio_crudo,
+            "precio": precio_crudo // 100 if precio_crudo is not None else None,
+            "moneda": "CLP",  # Verificado para el piloto de Oparts.
+            "disponible": variante.get("available"),
+        })
+
+    return {
+        "id_producto": str(producto["id"]),
+        "nombre": producto["title"],
+        "url": ficha,
+        "variantes": variantes,
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("url")
+    args = parser.parse_args()
+
     productos = []
-    for ficha in islice(listar_fichas(sys.argv[1]), 5):
+    for ficha in islice(listar_fichas(args.url), 5):
         if productos:
             sleep(1)
         productos.append(extraer_producto(ficha))
@@ -109,3 +81,7 @@ if __name__ == "__main__":
         ensure_ascii=False,
         indent=2,
     ))
+
+
+if __name__ == "__main__":
+    main()
