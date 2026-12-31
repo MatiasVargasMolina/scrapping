@@ -1,0 +1,7 @@
+{
+  "etiqueta": "Auto",
+  "hijos": [
+    {"etiqueta": "Frenos"},
+    {"etiqueta": "Motor", "hijos": [{"etiqueta": "Pastillas"}]}
+  ]
+}

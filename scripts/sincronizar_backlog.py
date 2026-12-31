@@ -8,7 +8,6 @@ from pathlib import Path
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
-
 ARCHIVO = Path(__file__).resolve().parents[1] / "backlog" / "requisitos.json"
 ID = r"REQ-[0-9]{3,}"
 POR_PAGINA = 100

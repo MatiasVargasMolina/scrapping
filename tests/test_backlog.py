@@ -4,7 +4,6 @@ from unittest.mock import patch
 
 from scripts import sincronizar_backlog as backlog
 
-
 REQUISITO = {
     "id": "REQ-010",
     "titulo": "Crear el informe",

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "catalogo-repuestos"
+version = "0.2.0"
+description = "Extracción, normalización y comparación de catálogos de repuestos"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+catalogo = "catalogo.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["catalogo*"]
+namespaces = false
