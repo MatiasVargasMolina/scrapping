@@ -10,7 +10,6 @@ query ($busqueda: String!, $pagina: Int!) {
     total_count
     page_info { current_page total_pages }
     items {
-      uid
       name
       sku
       url_key
@@ -26,14 +25,13 @@ query ($busqueda: String!, $pagina: Int!) {
 
 
 def extraer_lote(url_tienda, busqueda="Toyota", pagina=1):
-    cuerpo = json.dumps({
+    datos = {
         "query": CONSULTA,
         "variables": {"busqueda": busqueda, "pagina": pagina},
-    }).encode("utf-8")
-
+    }
     solicitud = Request(
         url_tienda.rstrip("/") + "/graphql",
-        data=cuerpo,
+        data=json.dumps(datos).encode("utf-8"),
         headers={
             "Content-Type": "application/json",
             "User-Agent": "CatalogoRepuestos/0.1",
@@ -43,8 +41,12 @@ def extraer_lote(url_tienda, busqueda="Toyota", pagina=1):
     with urlopen(solicitud, timeout=15) as respuesta:
         payload = json.load(respuesta)
 
+    if not isinstance(payload, dict):
+        raise ValueError("La respuesta de GraphQL no es un objeto JSON.")
+
     if payload.get("errors"):
-        raise ValueError(payload["errors"][0].get("message", "Error GraphQL"))
+        error = payload["errors"][0]
+        raise ValueError(error.get("message", "Error GraphQL"))
 
     productos = (payload.get("data") or {}).get("products")
     if not isinstance(productos, dict) or not isinstance(productos.get("items"), list):
@@ -53,7 +55,7 @@ def extraer_lote(url_tienda, busqueda="Toyota", pagina=1):
     return productos
 
 
-if __name__ == "__main__":
+def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("url")
     parser.add_argument("--buscar", default="Toyota")
@@ -65,3 +67,7 @@ if __name__ == "__main__":
         raise SystemExit(f"No se pudo leer el catálogo público: {error}")
 
     print(json.dumps(resultado, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,1606 @@
+{
+  "fuente": "Auditoria_tiendas_repuestos_Toyota.xlsx",
+  "version_excel": 28,
+  "hoja": "Tiendas",
+  "empresas": [
+    {
+      "id": 1,
+      "nombre": "Mundo Repuestos / Refax",
+      "clasificacion": "Compra web y precios",
+      "url": "https://mundorepuestos.com/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "Confirmado",
+      "observaciones": "Ficha indexada: depósito limpiaparabrisas Hilux a $21.720. Términos de compra online. La verificación humana limita el acceso directo.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://mundorepuestos.com/producto/0025037191513320052011/deposito-limpiaparabrisa-toyota-hilux-2500-2kd-ftv-kun25-dohc-16-valv-4wd"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://mundorepuestos.com/Includes/pdf/Terminos-Condiciones-MundoRepuestos.pdf#page=15"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Comauto / Mannheim",
+      "clasificacion": "Cotización, sin precio observado",
+      "url": "https://comauto.cl/toyota/",
+      "compra_web": "No observado",
+      "precio_publico": "No observado",
+      "formulario": "Contacto",
+      "whatsapp": "Cotización",
+      "toyota": "Confirmado",
+      "observaciones": "Página Toyota remite a cotizar por WhatsApp; Mannheim tiene además formulario general de contacto.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://comauto.cl/toyota/contacto/"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.mannheim.cl/contacto.html"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "Alsacia",
+      "clasificacion": "Portal mayorista restringido",
+      "url": "https://www.alsaciarepuestos.cl/",
+      "compra_web": "Con cuenta",
+      "precio_publico": "Con cuenta",
+      "formulario": "Alta B2B",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Portal mayorista: compras y precios reservados a cuentas de cliente. Formulario de alta, no cotización pública.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.alsaciarepuestos.cl//politicas"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nombre": "Toyo",
+      "clasificacion": "Cotización, sin precio observado",
+      "url": null,
+      "compra_web": "No observado",
+      "precio_publico": "No observado",
+      "formulario": "No verificado",
+      "whatsapp": "Cotización",
+      "toyota": "No verificado",
+      "observaciones": "Revisión de Matías: ficha de un tercero dirige a WhatsApp para cotizar. No vio precios ni tienda propia. Dominio candidato descartado.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://rptos.cl/empresas-repuestos/importadora-toyo-repuestos-limitada/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "nombre": "Autoplanet",
+      "clasificacion": "Compra web y precios",
+      "url": "https://www.autoplanet.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "Confirmado",
+      "observaciones": "Filtro de aceite Toyota Gaia a $14.000 con opción de agregar al carro.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.autoplanet.cl/busqueda/filtro-de-aceite-toyota-gaia"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "nombre": "Repuestodo",
+      "clasificacion": "Compra web y precios",
+      "url": "https://www.repuestodo.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "Confirmado",
+      "observaciones": "Ficha Toyota con carrito y opción de compra; el sitio opera como marketplace. Tiene sección de cotización, sin canal exacto verificado.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.repuestodo.cl/filtro-aceite-mann-w-68-80-toyota-corolla-tercel-charade-sg-8724/p"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.repuestodo.cl/cotiza-tus-repuestos"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "nombre": "Repuestos Mauricio Oros",
+      "clasificacion": "Cotización, sin precio observado",
+      "url": "http://www.mauriciooros.cl/",
+      "compra_web": "No verificado",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "Cotización",
+      "toyota": "No verificado",
+      "observaciones": "Matías confirmó la cotización por WhatsApp. El sitio no permitió corroborar carrito, precios públicos ni formulario.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.mercantil.com/empresa/repuestos-mauricio-oros/santiago/300089720/esp/"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "nombre": "Auto Castillo",
+      "clasificacion": "Cotización, sin precio observado",
+      "url": "https://www.autocastillo.cl/",
+      "compra_web": "No observado",
+      "precio_publico": "No observado",
+      "formulario": "Cotización",
+      "whatsapp": "Cotización",
+      "toyota": "No verificado",
+      "observaciones": "Páginas de repuestos y sucursales ofrecen formulario y WhatsApp con ejecutivos; sin precio ni carrito observados.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.autocastillo.cl/repuestos/"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.autocastillo.cl/sucursales/sucursal-santiago/"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "nombre": "Toyota Repuestos Multimak",
+      "clasificacion": "Cotización, sin precio observado",
+      "url": null,
+      "compra_web": "No verificado",
+      "precio_publico": "No verificado",
+      "formulario": "Cotización",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Matías confirmó un formulario de cotización y datos de contacto. WhatsApp, precios y compra web no verificados.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.mercantil.com/empresa/comercial-multimak-limitada/santiago/300374718/esp/"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "nombre": "RC Repuestos La Serena",
+      "clasificacion": "Sin web propia o solo contacto",
+      "url": null,
+      "compra_web": "Sin web propia",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "Indicio",
+      "toyota": "No verificado",
+      "observaciones": "Matías confirmó que no tiene web propia. El directorio señala WhatsApp como indicio; sin confirmación de compra, precios ni cotización.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.mundochileno.com/rc-repuestos-F120DC70213D144"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "nombre": "Repuestos Libertad Toyota",
+      "clasificacion": "Precios, sin compra web verificada",
+      "url": "https://www.repuestoslibertad.cl/sf_repuestos",
+      "compra_web": "No verificado",
+      "precio_publico": "Sí",
+      "formulario": "Contacto",
+      "whatsapp": "Cotización",
+      "toyota": "Confirmado",
+      "observaciones": "Balatas Yaris NSP151 a $60.000. Tiene WhatsApp y formulario general. El sitio muestra carrito, pero la ficha no ofrece agregar ni comprar.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.repuestoslibertad.cl/prod_balatas-yaris-nsp151"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.repuestoslibertad.cl/contacto.php"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "nombre": "Central Toyota",
+      "clasificacion": "Sin web propia o solo contacto",
+      "url": null,
+      "compra_web": "Sin web propia",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Matías confirmó que no tiene web propia. Solo figura un teléfono en el directorio; no se verificaron precios ni canales de cotización.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://cl.todosnegocios.com/central-toyota-2-2697-4141"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "nombre": "Oparts",
+      "clasificacion": "Compra web y precios",
+      "url": "https://oparts.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "Contacto",
+      "whatsapp": "No verificado",
+      "toyota": "Confirmado",
+      "observaciones": "Colección Toyota con precios y carrito. Algunos accesos directos pueden estar limitados.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://oparts.cl/collections/toyota"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://oparts.cl/pages/contacto"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "nombre": "Repuestos Líder Chile",
+      "clasificacion": "Cotización, sin precio observado",
+      "url": "https://www.repuestoslider.cl/",
+      "compra_web": "No observado",
+      "precio_publico": "No observado",
+      "formulario": "Cotización",
+      "whatsapp": "No verificado",
+      "toyota": "Confirmado",
+      "observaciones": "Categoría Toyota con solicitud de cotización. El portal de pago directo no acredita un carrito web.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.repuestoslider.cl/repuestos/toyota/"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "nombre": "Repuesto Center",
+      "clasificacion": "Compra web y precios",
+      "url": "https://repuestocenter.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "Contacto",
+      "whatsapp": "Cotización",
+      "toyota": "No verificado",
+      "observaciones": "Catálogo con precios y opción de compra. Especialización en marcas chinas e indias; Toyota no confirmado.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://repuestocenter.cl/catalogo-en-linea/page/303/"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://repuestocenter.cl/contacto/"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "nombre": "Repstock",
+      "clasificacion": "Compra web y precios",
+      "url": "https://repstock.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "No verificado",
+      "whatsapp": "Contacto",
+      "toyota": "Confirmado",
+      "observaciones": "Ficha Toyota Yaris con precio, carrito y WhatsApp de apoyo para verificar compatibilidad.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://repstock.cl/products/terminal-direccion-para-toyota-yaris-1-5-1999-2005?variant=47391806455982"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "nombre": "Alejandra Vegan Spa (identidad probable)",
+      "clasificacion": "Sin web propia o solo contacto",
+      "url": null,
+      "compra_web": "Sin web propia",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Matías indicó que no tiene web propia. No se atribuye el sitio de la posible coincidencia Alejandra Vega Moya. Precios y cotización no verificados.",
+      "evidencias": []
+    },
+    {
+      "id": 20,
+      "nombre": "Alicom Llantas",
+      "clasificacion": "Precios, sin compra web verificada",
+      "url": "https://www.facebook.com/366047103416833/",
+      "compra_web": "No verificado",
+      "precio_publico": "Publicación social",
+      "formulario": "No verificado",
+      "whatsapp": "Cotización",
+      "toyota": "No verificado",
+      "observaciones": "Precios de llantas y cotización WhatsApp en publicaciones replicadas. No se atribuyó la tienda homónima de detailing.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.autos1000.com/CL/Santiago/366047103416833/Alicom-llantas"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "nombre": "AutoStock",
+      "clasificacion": "Compra web y precios",
+      "url": "https://autostock.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "No observado",
+      "whatsapp": "Cotización",
+      "toyota": "No verificado",
+      "observaciones": "Tienda con carrito y precios. La opción de cotización online redirige a atención por WhatsApp.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://autostock.cl/tienda/"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://autostock.cl/sucursales/cotiza-online/"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "nombre": "Boliche del Repuesto",
+      "clasificacion": "Compra web y precios",
+      "url": "https://www.boliche.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "Cotización",
+      "whatsapp": "Cotización",
+      "toyota": "Confirmado",
+      "observaciones": "Catálogo Toyota con precios y carrito; formulario de cotización y WhatsApp de venta visibles en el sitio.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.boliche.cl/models/toyota/"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.boliche.cl/cotizaciones/"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "nombre": "Repuestos BYC SpA (El Bosque)",
+      "clasificacion": "Compra web y precios",
+      "url": "https://www.repuestosbyc.cl/collections",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "Contacto",
+      "whatsapp": "Contacto",
+      "toyota": "No verificado",
+      "observaciones": "Sitio indicado por Matías: precios y carrito en otras marcas. Toyota no verificado. El Word dice Rancagua; no se acreditó vínculo.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver producto",
+          "url": "https://www.repuestosbyc.cl/products/tapa-radiador-ssangyong-original-todos-los-modelos"
+        },
+        {
+          "etiqueta": "Ver contacto",
+          "url": "https://www.repuestosbyc.cl/pages/contact"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "nombre": "Camont",
+      "clasificacion": "Compra web y precios",
+      "url": "https://camont.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "Contacto",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Catálogo con precios (defensa a $150.000) y compra web. Formulario de contacto general.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://camont.cl/categoria-producto/defensas/"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://camont.cl/contacto/"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "nombre": "Casa de Repuestos Chile",
+      "clasificacion": "Compra web y precios",
+      "url": "https://casaderepuestos.cl/aceites-y-lubricantes",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "Cotización",
+      "whatsapp": "No verificado",
+      "toyota": "Confirmado",
+      "observaciones": "Catálogo Toyota Hilux con precios IVA incluido. Carrito y formulario de cotización. WhatsApp no verificado.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://casaderepuestos.cl/toyota-hilux-camioneta-pick-up-24-1998-2006-2rz-fe/carroceria"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://casaderepuestos.cl/cotizacion"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "nombre": "Comercial Alizer / Repuestos Alizer",
+      "clasificacion": "Compra web y precios",
+      "url": "https://comercialalizer.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "Contacto",
+      "whatsapp": "Cotización",
+      "toyota": "Confirmado",
+      "observaciones": "Mismo comercio según sitio propio. Colección Toyota Yaris con precios y carrito; contacto y WhatsApp.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://comercialalizer.cl/collections/modelo-toyota-yaris"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://comercialalizer.cl/policies/contact-information"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "nombre": "CR Diésel",
+      "clasificacion": "Compra web y precios",
+      "url": "https://www.crdiesel.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "No verificado",
+      "whatsapp": "Contacto",
+      "toyota": "No verificado",
+      "observaciones": "Fichas indexadas con precios + IVA, carrito y WhatsApp de ventas. La apertura directa de algunas páginas no fue posible.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.crdiesel.cl/"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.crdiesel.cl/metodos-de-pago/"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "nombre": "CYR Motors",
+      "clasificacion": "Canal marketplace",
+      "url": "https://repuestoscyr.cl/",
+      "compra_web": "Marketplace",
+      "precio_publico": "Marketplace",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "Confirmado",
+      "observaciones": "Se identifica como vendedor de aceite original Toyota en Mercado Libre. Tienda web propia no verificable.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.mercadolibre.cl/aceite-original-toyota-10w30-motor-bencinero-38-litros/up/MLCU35596721"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "nombre": "DH Repuestos",
+      "clasificacion": "Sin web propia o solo contacto",
+      "url": null,
+      "compra_web": "Sin web propia",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Matías confirma que DH Repuestos no tiene web propia. Es distinto de DyH Repuestos Chile (ID 64).",
+      "evidencias": []
+    },
+    {
+      "id": 32,
+      "nombre": "ENE MAS Parabrisas",
+      "clasificacion": "Cotización, sin precio observado",
+      "url": "https://www.enemasparabrisas.cl/",
+      "compra_web": "No observado",
+      "precio_publico": "No observado",
+      "formulario": "Cotización",
+      "whatsapp": "Cotización",
+      "toyota": "No verificado",
+      "observaciones": "Cotizador web y WhatsApp alternativo visibles. No se observaron compras ni precios de parabrisas.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.enemasparabrisas.cl/cotizador-web/"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "nombre": "Full Parabrisas",
+      "clasificacion": "Compra web y precios",
+      "url": "https://fullparabrisas.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "Cotización",
+      "whatsapp": "Cotización",
+      "toyota": "Confirmado",
+      "observaciones": "Parabrisas Toyota Corolla 2020–2023 a $191.300 y carrito. Cotizador web y WhatsApp disponibles.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://fullparabrisas.cl/producto/parabrisas-toyota-corolla-20/"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://fullparabrisas.cl/cotizacion-express/"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "nombre": "Go Motors",
+      "clasificacion": "Compra web y precios",
+      "url": "https://gomotors.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "Contacto",
+      "whatsapp": "Contacto",
+      "toyota": "Confirmado",
+      "observaciones": "Filtro de combustible original Hilux a $40.000, botón de compra y carrito. Formulario general y WhatsApp.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://gomotors.cl/collections/filtros-de-combustible/products/filtro-de-combustible-original-toyota-hilux-2016-2024"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://gomotors.cl/pages/contacto"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "nombre": "Gomatex",
+      "clasificacion": "Compra web y precios",
+      "url": "https://www.gomatex.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "Cotización",
+      "whatsapp": "Cotización",
+      "toyota": "No verificado",
+      "observaciones": "Ficha de filtro MANN con precio y carrito. Página específica de contacto y cotizaciones.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.gomatex.cl/product/filtro-respiradero-cartucho-secador-de-aire-tb-1374-13x-mann-filter-ex-tb-1374x"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.gomatex.cl/form/contacto-y-cotizaciones"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "nombre": "Henry Parabrisas",
+      "clasificacion": "Cotización, sin precio observado",
+      "url": "https://henryparabrisas.my.canva.site/",
+      "compra_web": "No observado",
+      "precio_publico": "No observado",
+      "formulario": "No observado",
+      "whatsapp": "Cotización",
+      "toyota": "No verificado",
+      "observaciones": "Sitio de la empresa invita a cotizar por WhatsApp. Sin formulario, carrito ni precio observados.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://henryparabrisas.my.canva.site/"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "nombre": "Importadora de Repuestos Brasil / IMBRA",
+      "clasificacion": "Portal mayorista restringido",
+      "url": "https://www.imbra.cl/",
+      "compra_web": "Con cuenta",
+      "precio_publico": "No observado",
+      "formulario": "Indicio",
+      "whatsapp": "Indicio",
+      "toyota": "No verificado",
+      "observaciones": "Dominio oficial muestra ingreso mayorista, sin precios públicos observados. Micrositio coincidente muestra alta y WhatsApp, sin vínculo oficial comprobado.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://imbra.publikate.cl/catalogo/repuestos"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://imbra.publikate.cl/cliente-mayorista"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "nombre": "Itzaglass Motors",
+      "clasificacion": "Sin web propia o solo contacto",
+      "url": "https://www.facebook.com/107680835092576/",
+      "compra_web": "No verificado",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Publicaciones replicadas indican cotización por móvil. El perfil original no abrió; sin enlace WhatsApp confirmado.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.findglocal.com/CL/Santiago/107680835092576/Itzaglass-Motors"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "nombre": "OK Repuestos (identidad ambigua)",
+      "clasificacion": "Sin web propia o solo contacto",
+      "url": null,
+      "compra_web": "Sin web propia",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Sin web propia, según Matías. OKA Repuestos y OK Parts no se atribuyen a este comercio.",
+      "evidencias": []
+    },
+    {
+      "id": 40,
+      "nombre": "Parabrisas BYG",
+      "clasificacion": "Sin web propia o solo contacto",
+      "url": null,
+      "compra_web": "Sin web propia",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Matías confirma que Parabrisas BYG no tiene web propia.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.mundochileno.com/la-serena/parabrisas"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.mundochileno.com/la-ligua/parabrisas"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "nombre": "Parabrisas en Línea",
+      "clasificacion": "Cotización, sin precio observado",
+      "url": "https://parabrisasenlinea.cl/",
+      "compra_web": "No observado",
+      "precio_publico": "No observado",
+      "formulario": "Cotización",
+      "whatsapp": "Cotización",
+      "toyota": "No verificado",
+      "observaciones": "Formulario con carga de foto y WhatsApp. No se observaron precios unitarios ni carrito.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://parabrisasenlinea.cl/"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "nombre": "Parabrisas La Oferta",
+      "clasificacion": "Sin web propia o solo contacto",
+      "url": null,
+      "compra_web": "Sin web propia",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Matías confirma que Parabrisas La Oferta no tiene web propia.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.mundochileno.com/parabrisas-la-oferta-F120CC0031FD540"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.facebook.com/738427022685385"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "nombre": "Vitepal",
+      "clasificacion": "Compra web y precios",
+      "url": "https://www.vitepal.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "Cotización",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Carrito y precios en accesorios. Los parabrisas se cotizan por formulario; no usar precio de accesorios para la canasta de vidrios.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.vitepal.cl/accesorios.html"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://cotizador.vitepal.cl/"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "nombre": "Parabrisas Valdovinos",
+      "clasificacion": "Cotización, sin precio observado",
+      "url": "https://parabrisasvaldovinos.cl/",
+      "compra_web": "No observado",
+      "precio_publico": "No observado",
+      "formulario": "Cotización",
+      "whatsapp": "Cotización",
+      "toyota": "No verificado",
+      "observaciones": "Cotizador y WhatsApp para cambio de parabrisas. No se observaron precios unitarios ni carrito.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://parabrisasvaldovinos.cl/cotizacion/"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://parabrisasvaldovinos.cl/cambio-de-parabrisas-santiago/"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "nombre": "Parabrisas MVP",
+      "clasificacion": "Sin web propia o solo contacto",
+      "url": null,
+      "compra_web": "Sin web propia",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Matías confirma que Parabrisas MVP no tiene web propia.",
+      "evidencias": []
+    },
+    {
+      "id": 46,
+      "nombre": "Rafolsparts",
+      "clasificacion": "Compra web y precios",
+      "url": "https://www.rafolsparts.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "Contacto",
+      "whatsapp": "Contacto",
+      "toyota": "Confirmado",
+      "observaciones": "Bisel para radio Toyota Hilux a $59.990 con carrito. La página de contacto ofrece formulario y chat comercial.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.rafolsparts.cl/"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.rafolsparts.cl/contacto-desarmaduria-camioneta/"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "nombre": "Recasur",
+      "clasificacion": "Cotización, sin precio observado",
+      "url": "https://tienda.recasur.cl/",
+      "compra_web": "No observado",
+      "precio_publico": "No observado",
+      "formulario": "No observado",
+      "whatsapp": "Cotización",
+      "toyota": "No verificado",
+      "observaciones": "La tienda B2C muestra aviso de mantenimiento y no exhibe productos; el sitio corporativo ofrece WhatsApp. Precios del 9 de diciembre son históricos.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://tienda.recasur.cl/"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://recasur.cl/contacto/"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "nombre": "Repuestos Fresman",
+      "clasificacion": "Compra web y precios",
+      "url": "https://repuestosfresman.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "Cotización",
+      "whatsapp": "Cotización",
+      "toyota": "Confirmado",
+      "observaciones": "Óptico Toyota RAV a $140.000 IVA incluido en tienda. También recibe cotizaciones por formulario y WhatsApp.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://repuestosfresman.cl/tienda/"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://repuestosfresman.cl/reptos-camionetas/repuestos-toyota-camionetas/"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "nombre": "Repuestos Patoil La Serena",
+      "clasificacion": "Cotización, sin precio observado",
+      "url": "https://patoil.cl/",
+      "compra_web": "No observado",
+      "precio_publico": "No observado",
+      "formulario": "No verificado",
+      "whatsapp": "Cotización",
+      "toyota": "Confirmado",
+      "observaciones": "El catálogo muestra rótula Corolla con CTA de cotización. Existe una página de carrito, pero no se verificó compra para las fichas revisadas.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://patoil.cl/repuestos/kendall?page=1152"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://patoil.cl/carroceria"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "nombre": "Repuestos Peter (Talagante)",
+      "clasificacion": "Compra web y precios",
+      "url": "https://repuestospeter.com/tienda/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "No verificado",
+      "whatsapp": "Cotización",
+      "toyota": "Sí",
+      "observaciones": "Figura como «Repuestos Petter» en el listado original. Kit Toyota Yaris/Corolla: $89.500 y botón de carrito. Cotiza por WhatsApp si falta una pieza.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://repuestospeter.com/tienda/embrague/kit-embrague/toyota-yaris-eco-1-5-1nzfe-corolla-1-6-4afe-valeo/"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://repuestospeter.com/"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "nombre": "Repuestos Arenas",
+      "clasificacion": "Compra web y precios",
+      "url": "https://repuestosarenas.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "No observado",
+      "whatsapp": "Contacto",
+      "toyota": "Confirmado",
+      "observaciones": "Catálogo Yaris con productos a precio visible y carrito. WhatsApp publicado en contacto.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://repuestosarenas.cl/models/yaris/"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://repuestosarenas.cl/contacto/"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "nombre": "Repuestos Sergio (Rancagua)",
+      "clasificacion": "Cotización, sin precio observado",
+      "url": "https://www.instagram.com/repuestos.sergio/",
+      "compra_web": "No verificado",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "Cotización",
+      "toyota": "No verificado",
+      "observaciones": "Reportaje confirma cotizaciones por WhatsApp en Carrera Pinto 1080. Sin compra web ni precios verificados.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://tucity.cl/rancagua/repuestos-de-autos/repuestos-sergio/485"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.rancaguatv.cl/noticias-de-actualidad/75-reportaje-local/9099-repuestos-sergio-el-prestigio-no-se-hereda%2C-se-honra-cada-d%C3%ADa"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "nombre": "Repuestos Tres Dobleces",
+      "clasificacion": "Compra web y precios",
+      "url": "https://www.repuestostresdobleces.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "No observado",
+      "whatsapp": "Cotización",
+      "toyota": "Confirmado",
+      "observaciones": "Par de bieletas Toyota 4Runner a $55.000; flujo de compra y opción de cotización por WhatsApp.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.repuestostresdobleces.cl/par-bieletas-traseras-toyota-4runner-2003-2009-ctr-clt-43-48830-60030"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "nombre": "SOS Filtros",
+      "clasificacion": "Sin web propia o solo contacto",
+      "url": "https://sosfiltros.cl/",
+      "compra_web": "No observado",
+      "precio_publico": "No observado",
+      "formulario": "Contacto",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Web propia con catálogo. Fichas revisadas sin precio ni carrito. Formulario general de contacto; el enlace de pago no es precio de un filtro.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://sosfiltros.cl/product/filtec-hu69-3x-23683-7/"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://sosfiltros.cl/product-category/filtros/filtros-de-aceite/"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "nombre": "Sound Glass",
+      "clasificacion": "Cotización, sin precio observado",
+      "url": "https://www.soundglass.cl/index.html",
+      "compra_web": "No verificado",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "Cotización",
+      "toyota": "No verificado",
+      "observaciones": "Matías indica que cotiza por WhatsApp y aporta su web. No se verificó compra online ni precios públicos.",
+      "evidencias": []
+    },
+    {
+      "id": 57,
+      "nombre": "Spiserautos",
+      "clasificacion": "Cotización, sin precio observado",
+      "url": "https://www.spiserautos.com/",
+      "compra_web": "No observado",
+      "precio_publico": "No observado",
+      "formulario": "No observado",
+      "whatsapp": "Cotización",
+      "toyota": "No verificado",
+      "observaciones": "Cotiza cristales por WhatsApp. El precio de $20.000 corresponde a un servicio de reparación; no acredita precio de repuesto.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.spiserautos.com/ubicaci"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.spiserautos.com/shop"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "nombre": "Super Repuestos (identidad ambigua)",
+      "clasificacion": "Sin web propia o solo contacto",
+      "url": null,
+      "compra_web": "Sin web propia",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Sin web propia, según Matías. No se confirmó que SR Super Repuestos en marketplace sea el mismo comercio.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.chiletrabajos.cl/trabajo/ayudante-de-bodega-3763095"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.mercadolibre.cl/tienda/sr-super-repuestos"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "nombre": "Titan Motors",
+      "clasificacion": "Cotización, sin precio observado",
+      "url": "https://titanmotors.cl/",
+      "compra_web": "No verificado",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "Cotización",
+      "toyota": "No verificado",
+      "observaciones": "Matías indica cotización por WhatsApp. Compra online y precios públicos no verificados.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.chiletrabajos.cl/trabajo/mecanico-automotriz-toyota-y-nissan-la-granja-3943984"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "nombre": "Total Car",
+      "clasificacion": "Precios, sin compra web verificada",
+      "url": "https://totalcar.cl/",
+      "compra_web": "No observado",
+      "precio_publico": "Sí",
+      "formulario": "No observado",
+      "whatsapp": "Cotización",
+      "toyota": "Confirmado",
+      "observaciones": "Kit de embrague Corolla a $345.000. Ofrece WhatsApp y marketplace; las condiciones indican pago tras confirmación.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://totalcar.cl/repuesto/kit-de-embrague--3121012340"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://totalcar.cl/terminos"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "nombre": "VYRepuestos / V&R",
+      "clasificacion": "Compra web y precios",
+      "url": "https://vyrepuestos.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "Contacto",
+      "whatsapp": "Contacto",
+      "toyota": "Confirmado",
+      "observaciones": "Tapabarro Toyota Yaris a $80.000 con carrito. Contacto web y WhatsApp de ventas.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://vyrepuestos.cl/1913-tapabarro-derecho-sh-toyota-yaris-2023-2026.html"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://vyrepuestos.cl/contactenos"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "nombre": "ZS Motor",
+      "clasificacion": "Compra web y precios",
+      "url": "https://www.zsmotor.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "No verificado",
+      "whatsapp": "Contacto",
+      "toyota": "Confirmado",
+      "observaciones": "Ficha Toyota RAV4 muestra precio lista $55.444, oferta $44.355 y botón Agregar. WhatsApp de atención.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.zsmotor.cl/pastilla-de-freno-delantera-gtx-silver-ceramic-toyota-rav-4-2006-pf-sc-d-1211-gtx-p0826-rppasfrd03540/p"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.zsmotor.cl/accesorios"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "nombre": "La Casa del Radiador / Radiadores Alternativos",
+      "clasificacion": "Compra web y precios",
+      "url": "https://www.radiadoresalternativos.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "No verificado",
+      "whatsapp": "Cotización",
+      "toyota": "No verificado",
+      "observaciones": "Compra y precios en el catálogo; también cotiza por WhatsApp. El sitio confirma que usa ambos nombres.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.radiadoresalternativos.cl/"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.radiadoresalternativos.cl/somos-la-casa-del-radiador/"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "nombre": "DyH Repuestos Chile",
+      "clasificacion": "Compra web y precios",
+      "url": "https://www.dyhchile.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "No verificado",
+      "whatsapp": "Contacto",
+      "toyota": "No verificado",
+      "observaciones": "Tienda con precios y flujo de pago. WhatsApp de contacto en sitio oficial; se mantiene separada de DH Repuestos.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.dyhchile.cl/all"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.dyhchile.cl/contact"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "nombre": "Noelia Repuestos Araucanía",
+      "clasificacion": "Canal marketplace",
+      "url": null,
+      "compra_web": "Marketplace",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "Sí",
+      "observaciones": "Aviso Hilux en Mercado Libre coincide por nombre y dirección en Temuco. Sin precio ni compra web propia verificados.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.reddesarmadurias.cl/desarmadurias/la-araucania/temuco/noelia-repuestos-toyota-temuco"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.mercadolibre.cl/parachoque-toyota-hilux-2020-rocco-sr/up/MLCU93915136"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "nombre": "Autonorte Antofagasta",
+      "clasificacion": "Compra web y precios",
+      "url": "https://autonorte.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "No verificado",
+      "whatsapp": "Cotización",
+      "toyota": "Confirmado",
+      "observaciones": "Amortiguadores RAV4 a $86.000 IVA incluido, carrito y opción de cotizar por WhatsApp.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://autonorte.cl/producto/amortiguadores-para-toyota-rav4-2006-2017-traseros/"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "nombre": "Central Repuestos E.I.R.L.",
+      "clasificacion": "Sin web propia o solo contacto",
+      "url": null,
+      "compra_web": "Sin web propia",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Sin web propia, según Matías. No se atribuye el Shopify de Central Repuestos RS CL a esta empresa de Antofagasta.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://dequienes.cl/diario-oficial/2013/08/22/guido-alejandro-ledezma-bugueno-comercial-y-servicios-integrales-automotrices-eirl-677682"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "nombre": "Todotoyota La Serena",
+      "clasificacion": "Sin web propia o solo contacto",
+      "url": null,
+      "compra_web": "Sin web propia",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Matías confirma que no tiene web propia. Solo se observó teléfono en directorios de Colombia 1720; WhatsApp no verificado.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://desarmadurias.com/la-serena/"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://cl.todosnegocios.com/todo-toyota-9-9255-2096"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "nombre": "Vigfor",
+      "clasificacion": "Canal marketplace",
+      "url": "https://www.vigfor.biz/",
+      "compra_web": "Marketplace",
+      "precio_publico": "Marketplace",
+      "formulario": "Contacto",
+      "whatsapp": "No verificado",
+      "toyota": "Confirmado",
+      "observaciones": "Tienda VIGFOR en Mercado Libre con precios de productos Toyota. Compra y precios en su sitio propio no verificados. Formulario general.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.mercadolibre.cl/tienda/vigfor"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.vigfor.biz/contact-5"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "nombre": "AmortiguadoresK",
+      "clasificacion": "Compra web y precios",
+      "url": "https://amortiguadoresk.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "Confirmado",
+      "observaciones": "Categoría Toyota con precios y carrito. El selector de neumáticos no acredita formulario; WhatsApp de despacho no acredita cotización.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://amortiguadoresk.cl/amortiguadores/toyota/"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "nombre": "Automotriz MS Premium",
+      "clasificacion": "Compra web y precios",
+      "url": "https://www.automotrizmspremium.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "Contacto",
+      "whatsapp": "Contacto",
+      "toyota": "Confirmado",
+      "observaciones": "Kit Aisin para Toyota 4Runner a $289.900 con compra web. Formulario de contacto y WhatsApp.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.automotrizmspremium.cl/kit-aisin-toyota-4runner-fj-cruiser-prado-2004-2009"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.automotrizmspremium.cl/contact"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "nombre": "Realtepuestos (tal como en el Word)",
+      "clasificacion": "Sin web propia o solo contacto",
+      "url": null,
+      "compra_web": "Sin web propia",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Matías confirma que Realtepuestos (tal como en el Word) no tiene web propia.",
+      "evidencias": []
+    },
+    {
+      "id": 75,
+      "nombre": "Global Repuestos Chile",
+      "clasificacion": "Precios, sin compra web verificada",
+      "url": "https://www.globalrepuestoschile.cl/",
+      "compra_web": "No verificado",
+      "precio_publico": "Sí",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "Sí",
+      "observaciones": "Sitio indicado por Matías. Tiene carrito y precios Toyota: bandeja Hilux $102.500. Las fichas Toyota revisadas estaban agotadas; compra no verificada. Distinto de Globalrep Temuco.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver catálogo Toyota",
+          "url": "https://www.globalrepuestoschile.cl/product-category/toyota/"
+        },
+        {
+          "etiqueta": "Ver ficha Hilux",
+          "url": "https://www.globalrepuestoschile.cl/product/bandeja-inferior-lh-1618-para-toyota-hilux/"
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "nombre": "Globalrep (Temuco)",
+      "clasificacion": "Cotización, sin precio observado",
+      "url": "https://globalrep.cl/",
+      "compra_web": "No observado",
+      "precio_publico": "No observado",
+      "formulario": "No observado",
+      "whatsapp": "Cotización",
+      "toyota": "No verificado",
+      "observaciones": "El sitio se presenta como Global Repuestos y ofrece WhatsApp con ejecutivos de venta. No se observó carrito o precios.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://globalrep.cl/ejecutivos/"
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "nombre": "Senaga",
+      "clasificacion": "Precios, sin compra web verificada",
+      "url": "https://senaga.cl/",
+      "compra_web": "No observado",
+      "precio_publico": "Sí",
+      "formulario": "No observado",
+      "whatsapp": "Cotización",
+      "toyota": "Confirmado",
+      "observaciones": "Precios visibles en una página promocional: kit neblineros Corolla a $50.000. Cotización por WhatsApp, sin carrito observado.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://senaga.cl/cyberday"
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "nombre": "China Repuestos Pernos (identidad probable)",
+      "clasificacion": "Sin web propia o solo contacto",
+      "url": null,
+      "compra_web": "Sin web propia",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Sin web propia, según Matías. Los enlaces de PERMO se conservan como referencias no atribuidas a este comercio.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://permo-china-repuestos.jumpseller.com/"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://permo-china-repuestos.jumpseller.com/contact"
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "nombre": "Casa del Embrague",
+      "clasificacion": "Compra web y precios",
+      "url": "https://casadelembrague.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "Contacto",
+      "whatsapp": "Contacto",
+      "toyota": "Confirmado",
+      "observaciones": "Kit Toyota Hilux a $250.000; el catálogo muestra carrito y el sitio publica WhatsApp y formulario de contacto.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://casadelembrague.cl/products/kit-embrague-toyota-hilux-kun"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://casadelembrague.cl/pages/contact"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "nombre": "Eurocas",
+      "clasificacion": "Compra web y precios",
+      "url": "https://www.eurocas.cl/",
+      "compra_web": "Sí",
+      "precio_publico": "Sí",
+      "formulario": "Contacto",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Catálogo con precios y guía de compra online. Formulario general; WhatsApp para ventas no confirmado.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.eurocas.cl/brand/eurocas"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.eurocas.cl/form/contacto"
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "nombre": "Repuestos GP (Green Parts)",
+      "clasificacion": "Canal marketplace",
+      "url": null,
+      "compra_web": "Marketplace",
+      "precio_publico": "No verificado",
+      "formulario": "Contacto externo",
+      "whatsapp": "No verificado",
+      "toyota": "Sí",
+      "observaciones": "Aviso Toyota en Yapo: «Consultar» y formulario de la plataforma. Sin precio visible ni compra web propia verificada.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://desarmaduriaschile.cl/desarmadurias/santiago"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.yapo.cl/autos-accesorios-para-autos-partes-y-piezas-otros/foco-optico-lh-toyota-yaris-sedan-2014-2017/27280451"
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "nombre": "Repuestos Antares",
+      "clasificacion": "Canal marketplace",
+      "url": "https://www.repuestosantares.cl/",
+      "compra_web": "Marketplace",
+      "precio_publico": "Marketplace",
+      "formulario": "Contacto",
+      "whatsapp": "No verificado",
+      "toyota": "Confirmado",
+      "observaciones": "La tienda deriva a Mercado Libre, donde se observaron precios Toyota. Formulario general propio; sin carrito en el dominio de la tienda.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.repuestosantares.cl/contacto/"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://listado.mercadolibre.cl/tienda/miktares/_BRAND_12185367"
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "nombre": "Namura Repuestos",
+      "clasificacion": "Sin web propia o solo contacto",
+      "url": null,
+      "compra_web": "Sin web propia",
+      "precio_publico": "No verificado",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Matías confirma que Namura Repuestos no tiene web propia.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.sernac.cl/portal/619/w3-article-38663.html"
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "nombre": "Real Repuestos",
+      "clasificacion": "Canal marketplace",
+      "url": null,
+      "compra_web": "Marketplace",
+      "precio_publico": "Marketplace",
+      "formulario": "No verificado",
+      "whatsapp": "No verificado",
+      "toyota": "No verificado",
+      "observaciones": "Perfil de vendedor con productos y precios indexados en Mercado Libre. No se confirmó web propia ni vínculo con Realtepuestos.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.mercadolibre.cl/pagina/roru8597658"
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "nombre": "Chile Parts",
+      "clasificacion": "Cotización, sin precio observado",
+      "url": "https://www.chileparts.cl/",
+      "compra_web": "No observado",
+      "precio_publico": "No observado",
+      "formulario": "Cotización",
+      "whatsapp": "Cotización",
+      "toyota": "No verificado",
+      "observaciones": "Funciona por solicitud de cotización y WhatsApp. No se observó compra ni precios publicados.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.chileparts.cl/como-funciona"
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "nombre": "Repuestos Don Pepe",
+      "clasificacion": "Precios, sin compra web verificada",
+      "url": "https://www.repuestosdonpepe.cl/",
+      "compra_web": "Anunciado",
+      "precio_publico": "Sí",
+      "formulario": "Cotización",
+      "whatsapp": "Indicio",
+      "toyota": "No verificado",
+      "observaciones": "Portada dice tienda en construcción; catálogo muestra precios, pero no se verificó compra operativa. Cotización y WhatsApp en aviso de 2025.",
+      "evidencias": [
+        {
+          "etiqueta": "Ver evidencia",
+          "url": "https://www.repuestosdonpepe.cl/tienda.php"
+        },
+        {
+          "etiqueta": "Ver otra fuente",
+          "url": "https://www.carep.cl/wp-content/uploads/2025/clasificados/Clasificados_Carep_octubre2025.pdf#page=1"
+        }
+      ]
+    }
+  ],
+  "marcas": [
+    {
+      "id": 81,
+      "nombre": "MTX",
+      "clasificacion": "Marca, no tienda",
+      "url": null,
+      "compra_web": "No aplica",
+      "precio_publico": "No aplica",
+      "formulario": "No aplica",
+      "whatsapp": "No aplica",
+      "toyota": "No aplica",
+      "observaciones": "Según Matías, MTX la manejan varias tiendas. Se conserva como marca del listado, no como comercio. No se atribuye el sitio de Grupo MTX / Motrix.",
+      "evidencias": []
+    }
+  ]
+}

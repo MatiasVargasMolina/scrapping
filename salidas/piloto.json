@@ -1,0 +1,261 @@
+{
+  "id_captura": "7240ff12-787a-4037-addc-bc07e7f3aa14",
+  "inicio_utc": "2026-12-12T01:24:59.065420+00:00",
+  "tiendas": [
+    {
+      "empresa_id": 13,
+      "nombre": "Oparts",
+      "plataforma": "shopify",
+      "url_original": "https://oparts.cl/",
+      "base_extraccion": "https://oparts.cl/",
+      "url_coleccion": "https://oparts.cl/collections/toyota",
+      "alcance": "colección Toyota, primera página",
+      "productos": [
+        {
+          "id_producto": "9042299781356",
+          "nombre": "Juego Pastillas de Freno Toyota Hilux 2.5 2009/2015",
+          "url": "https://oparts.cl/products/juego-pastillas-de-freno-toyota-hilux-2-5-2009-2015",
+          "variantes": [
+            {
+              "id_variante": "47364596695276",
+              "sku": "8776-D1567CH",
+              "precio_crudo": 2199000,
+              "precio": 21990,
+              "moneda": "CLP",
+              "disponible": true
+            }
+          ]
+        },
+        {
+          "id_producto": "8983630119148",
+          "nombre": "Cremallera Direccion Toyota Yaris 1.5 2017/2022",
+          "url": "https://oparts.cl/products/cremallera-direccion-toyota-yaris-1-5-2017-2022",
+          "variantes": [
+            {
+              "id_variante": "47364370399468",
+              "sku": "20621582",
+              "precio_crudo": 10799000,
+              "precio": 107990,
+              "moneda": "CLP",
+              "disponible": false
+            }
+          ]
+        },
+        {
+          "id_producto": "8983626875116",
+          "nombre": "Kit Distribucion Toto Toyota Yaris 1.5 2017/2022",
+          "url": "https://oparts.cl/products/kit-distribucion-toto-toyota-yaris-1-5-2017-2022",
+          "variantes": [
+            {
+              "id_variante": "47364619534572",
+              "sku": "9959174",
+              "precio_crudo": 8199000,
+              "precio": 81990,
+              "moneda": "CLP",
+              "disponible": false
+            }
+          ]
+        },
+        {
+          "id_producto": "9013012398316",
+          "nombre": "Intercooler Toyota Hilux 2.5 2005/2010",
+          "url": "https://oparts.cl/products/intercooler-toyota-hilux-2-5-2005-2010",
+          "variantes": [
+            {
+              "id_variante": "47364379607276",
+              "sku": "90970555",
+              "precio_crudo": 7699000,
+              "precio": 76990,
+              "moneda": "CLP",
+              "disponible": false
+            }
+          ]
+        },
+        {
+          "id_producto": "9240997757164",
+          "nombre": "Par Discos de Freno Delanteros Toyota Yaris Sport 1.3 1999/2005",
+          "url": "https://oparts.cl/products/par-discos-de-freno-delanteros-toyota-yaris-sport-1-3-1999-2006",
+          "variantes": [
+            {
+              "id_variante": "47596051792108",
+              "sku": "93-16F",
+              "precio_crudo": 5200000,
+              "precio": 52000,
+              "moneda": "CLP",
+              "disponible": true
+            }
+          ]
+        }
+      ],
+      "estado": "ok",
+      "total": 5
+    },
+    {
+      "empresa_id": 51,
+      "nombre": "Repuestos Peter (Talagante)",
+      "plataforma": "woocommerce",
+      "url_original": "https://repuestospeter.com/tienda/",
+      "base_extraccion": "https://repuestospeter.com/",
+      "url_coleccion": null,
+      "alcance": "búsqueda Toyota",
+      "paginas_leidas": [
+        1,
+        2
+      ],
+      "total_paginas": 22,
+      "productos": [
+        {
+          "id_producto": "10285",
+          "nombre": "Kit de embrague para Toyota Urban Cruiser 1.3 desde 2010 a 2017 VALEO",
+          "url": "https://repuestospeter.com/tienda/embrague/kit-embrague/kit-de-embrague-para-toyota-urban-cruiser-1-3-desde-2010-a-2017-valeo/",
+          "tipo": "simple",
+          "sku": "00090276966+stphid",
+          "precio_crudo": "122900",
+          "precio": 122900,
+          "moneda": "CLP",
+          "disponible": true,
+          "variantes": [],
+          "variantes_pendientes": false
+        },
+        {
+          "id_producto": "9994",
+          "nombre": "Maza de rueda para Toyota Urban Cruiser 1.3 desde 2010 a 2016",
+          "url": "https://repuestospeter.com/tienda/direccion/maza-rueda/toyota-urban-cruiser-1-3-desde-2010-a-2016/",
+          "tipo": "variable",
+          "sku": "REFAX-9959331",
+          "precio_crudo": "19900",
+          "precio": 19900,
+          "moneda": "CLP",
+          "disponible": true,
+          "variantes": [
+            {
+              "id_variante": "9996",
+              "opcion": "Lado: Ambos lados",
+              "sku": "REFAX-9959331×2",
+              "precio_crudo": "36900",
+              "precio": 36900,
+              "moneda": "CLP",
+              "disponible": true
+            },
+            {
+              "id_variante": "9995",
+              "opcion": "Lado: Solo un lado",
+              "sku": "REFAX-9959331",
+              "precio_crudo": "19900",
+              "precio": 19900,
+              "moneda": "CLP",
+              "disponible": true
+            }
+          ],
+          "variantes_pendientes": false
+        },
+        {
+          "id_producto": "9481",
+          "nombre": "Kit de embrague para Toyota Yaris 1.5 Sport 2NRFE desde 2017 a 2024 EXEDY Original",
+          "url": "https://repuestospeter.com/tienda/embrague/kit-embrague/toyota-yaris-1-5-sport-2nrfe-exedy/",
+          "tipo": "simple",
+          "sku": "ty10634",
+          "precio_crudo": "101990",
+          "precio": 101990,
+          "moneda": "CLP",
+          "disponible": true,
+          "variantes": [],
+          "variantes_pendientes": false
+        },
+        {
+          "id_producto": "9480",
+          "nombre": "Kit de embrague para Toyota Hilux 2.5 desde 2005 a 2013 Motor 2KD Diesel 4×2 y 4×4 EXEDY",
+          "url": "https://repuestospeter.com/tienda/embrague/kit-embrague/toyota-hilux-2-5-motor-2kd-diesel-4x2-4x4-exedy/",
+          "tipo": "simple",
+          "sku": "000902720-3-1",
+          "precio_crudo": "285900",
+          "precio": 285900,
+          "moneda": "CLP",
+          "disponible": true,
+          "variantes": [],
+          "variantes_pendientes": false
+        },
+        {
+          "id_producto": "9477",
+          "nombre": "Kit de embrague para Toyota Hilux 3.0 desde 2012 a 2015 Diesel 4×4 Motor 1KD EXEDY",
+          "url": "https://repuestospeter.com/tienda/embrague/kit-embrague/toyota-hilux-3-0-diesel-4x4-motor-1kd-exedy/",
+          "tipo": "simple",
+          "sku": "9951349-1-1",
+          "precio_crudo": "285900",
+          "precio": 285900,
+          "moneda": "CLP",
+          "disponible": true,
+          "variantes": [],
+          "variantes_pendientes": false
+        },
+        {
+          "id_producto": "9476",
+          "nombre": "Kit de embrague para Toyota Hilux 3.0 desde 2012 a 2015 Diesel 4×4 Motor 1KD",
+          "url": "https://repuestospeter.com/tienda/embrague/kit-embrague/toyota-hilux-3-0-diesel-4x4-motor-1kd-valeo/",
+          "tipo": "simple",
+          "sku": "9951349-1",
+          "precio_crudo": "159900",
+          "precio": 159900,
+          "moneda": "CLP",
+          "disponible": true,
+          "variantes": [],
+          "variantes_pendientes": false
+        },
+        {
+          "id_producto": "9472",
+          "nombre": "Kit de embrague para Toyota Tercel 1.3/1.5 desde 1990 a 1999 – Corolla 1.3/1.6 VALEO",
+          "url": "https://repuestospeter.com/tienda/embrague/kit-embrague/toyota-tercel-2e-3e-5e-corolla-1-3-1-6-valeo/",
+          "tipo": "simple",
+          "sku": "REFAX-0013634-2",
+          "precio_crudo": "77900",
+          "precio": 77900,
+          "moneda": "CLP",
+          "disponible": true,
+          "variantes": [],
+          "variantes_pendientes": false
+        },
+        {
+          "id_producto": "9471",
+          "nombre": "Kit de embrague para Toyota Yaris Sport 1.3 Eco – Vitz 1.3 desde 1999 a 2005 VALEO",
+          "url": "https://repuestospeter.com/tienda/embrague/kit-embrague/toyota-yaris-sport-1-3-eco-vitz-1-3-1999-a-2005-valeo/",
+          "tipo": "simple",
+          "sku": "REFAX-0013634-1-2",
+          "precio_crudo": "77900",
+          "precio": 77900,
+          "moneda": "CLP",
+          "disponible": true,
+          "variantes": [],
+          "variantes_pendientes": false
+        },
+        {
+          "id_producto": "9469",
+          "nombre": "Kit de embrague para Toyota Yaris Sport 1.3 desde 2006 a 2015 VALEO",
+          "url": "https://repuestospeter.com/tienda/embrague/kit-embrague/toyota-yaris-sport-1-3-urban-cruiser-2006-2015-valeo/",
+          "tipo": "simple",
+          "sku": "000902769-6",
+          "precio_crudo": "77900",
+          "precio": 77900,
+          "moneda": "CLP",
+          "disponible": true,
+          "variantes": [],
+          "variantes_pendientes": false
+        },
+        {
+          "id_producto": "9467",
+          "nombre": "Kit de embrague para Toyota Yaris Sport 1.3 Eco – Vitz 1.3 desde 1999 a 2005 VALEO",
+          "url": "https://repuestospeter.com/tienda/embrague/kit-embrague/toyota-yaris-sport-1-3-eco-vitz-1999-2005-valeo/",
+          "tipo": "simple",
+          "sku": "REFAX-0013634-1",
+          "precio_crudo": "74900",
+          "precio": 74900,
+          "moneda": "CLP",
+          "disponible": true,
+          "variantes": [],
+          "variantes_pendientes": false
+        }
+      ],
+      "estado": "ok",
+      "total": 10
+    }
+  ]
+}

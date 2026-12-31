@@ -1,0 +1,669 @@
+{
+  "resumen": {
+    "plataforma_no_confirmada": 14,
+    "fuera_del_alcance_del_catalogo": 24,
+    "sin_url_web": 19,
+    "plataforma_detectada": 17,
+    "error_conexion": 1,
+    "pausada": 1,
+    "no_permitida_por_robots": 3
+  },
+  "tiendas": [
+    {
+      "empresa_id": 1,
+      "nombre": "Mundo Repuestos / Refax",
+      "url_original": "https://mundorepuestos.com/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_no_confirmada",
+      "plataforma": "desconocida",
+      "senales": []
+    },
+    {
+      "empresa_id": 2,
+      "nombre": "Comauto / Mannheim",
+      "url_original": "https://comauto.cl/toyota/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 3,
+      "nombre": "Alsacia",
+      "url_original": "https://www.alsaciarepuestos.cl/",
+      "clasificacion": "Portal mayorista restringido",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 4,
+      "nombre": "Toyo",
+      "url_original": null,
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "sin_url_web"
+    },
+    {
+      "empresa_id": 5,
+      "nombre": "Autoplanet",
+      "url_original": "https://www.autoplanet.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_no_confirmada",
+      "plataforma": "desconocida",
+      "senales": []
+    },
+    {
+      "empresa_id": 6,
+      "nombre": "Repuestodo",
+      "url_original": "https://www.repuestodo.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_no_confirmada",
+      "plataforma": "desconocida",
+      "senales": []
+    },
+    {
+      "empresa_id": 7,
+      "nombre": "Repuestos Mauricio Oros",
+      "url_original": "http://www.mauriciooros.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 8,
+      "nombre": "Auto Castillo",
+      "url_original": "https://www.autocastillo.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 9,
+      "nombre": "Toyota Repuestos Multimak",
+      "url_original": null,
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "sin_url_web"
+    },
+    {
+      "empresa_id": 10,
+      "nombre": "RC Repuestos La Serena",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "sin_url_web"
+    },
+    {
+      "empresa_id": 11,
+      "nombre": "Repuestos Libertad Toyota",
+      "url_original": "https://www.repuestoslibertad.cl/sf_repuestos",
+      "clasificacion": "Precios, sin compra web verificada",
+      "estado": "plataforma_no_confirmada",
+      "plataforma": "desconocida",
+      "senales": []
+    },
+    {
+      "empresa_id": 12,
+      "nombre": "Central Toyota",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "sin_url_web"
+    },
+    {
+      "empresa_id": 13,
+      "nombre": "Oparts",
+      "url_original": "https://oparts.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_detectada",
+      "plataforma": "shopify",
+      "senales": [
+        "shopify: shopify.theme",
+        "shopify: /cdn/shop/"
+      ]
+    },
+    {
+      "empresa_id": 14,
+      "nombre": "Repuestos Líder Chile",
+      "url_original": "https://www.repuestoslider.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 16,
+      "nombre": "Repuesto Center",
+      "url_original": "https://repuestocenter.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "error_conexion",
+      "detalle": "The read operation timed out"
+    },
+    {
+      "empresa_id": 18,
+      "nombre": "Repstock",
+      "url_original": "https://repstock.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "pausada"
+    },
+    {
+      "empresa_id": 19,
+      "nombre": "Alejandra Vegan Spa (identidad probable)",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "sin_url_web"
+    },
+    {
+      "empresa_id": 20,
+      "nombre": "Alicom Llantas",
+      "url_original": "https://www.facebook.com/366047103416833/",
+      "clasificacion": "Precios, sin compra web verificada",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 22,
+      "nombre": "AutoStock",
+      "url_original": "https://autostock.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_detectada",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ]
+    },
+    {
+      "empresa_id": 23,
+      "nombre": "Boliche del Repuesto",
+      "url_original": "https://www.boliche.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_detectada",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ]
+    },
+    {
+      "empresa_id": 24,
+      "nombre": "Repuestos BYC SpA (El Bosque)",
+      "url_original": "https://www.repuestosbyc.cl/collections",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_detectada",
+      "plataforma": "shopify",
+      "senales": [
+        "shopify: shopify.theme",
+        "shopify: /cdn/shop/"
+      ]
+    },
+    {
+      "empresa_id": 25,
+      "nombre": "Camont",
+      "url_original": "https://camont.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_detectada",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ]
+    },
+    {
+      "empresa_id": 26,
+      "nombre": "Casa de Repuestos Chile",
+      "url_original": "https://casaderepuestos.cl/aceites-y-lubricantes",
+      "clasificacion": "Compra web y precios",
+      "estado": "no_permitida_por_robots"
+    },
+    {
+      "empresa_id": 27,
+      "nombre": "Comercial Alizer / Repuestos Alizer",
+      "url_original": "https://comercialalizer.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_detectada",
+      "plataforma": "shopify",
+      "senales": [
+        "shopify: shopify.theme",
+        "shopify: /cdn/shop/"
+      ]
+    },
+    {
+      "empresa_id": 28,
+      "nombre": "CR Diésel",
+      "url_original": "https://www.crdiesel.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_detectada",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ]
+    },
+    {
+      "empresa_id": 29,
+      "nombre": "CYR Motors",
+      "url_original": "https://repuestoscyr.cl/",
+      "clasificacion": "Canal marketplace",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 30,
+      "nombre": "DH Repuestos",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "sin_url_web"
+    },
+    {
+      "empresa_id": 32,
+      "nombre": "ENE MAS Parabrisas",
+      "url_original": "https://www.enemasparabrisas.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 33,
+      "nombre": "Full Parabrisas",
+      "url_original": "https://fullparabrisas.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_detectada",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ]
+    },
+    {
+      "empresa_id": 34,
+      "nombre": "Go Motors",
+      "url_original": "https://gomotors.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_detectada",
+      "plataforma": "shopify",
+      "senales": [
+        "shopify: shopify.theme",
+        "shopify: /cdn/shop/"
+      ]
+    },
+    {
+      "empresa_id": 35,
+      "nombre": "Gomatex",
+      "url_original": "https://www.gomatex.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "no_permitida_por_robots"
+    },
+    {
+      "empresa_id": 36,
+      "nombre": "Henry Parabrisas",
+      "url_original": "https://henryparabrisas.my.canva.site/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 37,
+      "nombre": "Importadora de Repuestos Brasil / IMBRA",
+      "url_original": "https://www.imbra.cl/",
+      "clasificacion": "Portal mayorista restringido",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 38,
+      "nombre": "Itzaglass Motors",
+      "url_original": "https://www.facebook.com/107680835092576/",
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 39,
+      "nombre": "OK Repuestos (identidad ambigua)",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "sin_url_web"
+    },
+    {
+      "empresa_id": 40,
+      "nombre": "Parabrisas BYG",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "sin_url_web"
+    },
+    {
+      "empresa_id": 41,
+      "nombre": "Parabrisas en Línea",
+      "url_original": "https://parabrisasenlinea.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 42,
+      "nombre": "Parabrisas La Oferta",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "sin_url_web"
+    },
+    {
+      "empresa_id": 43,
+      "nombre": "Vitepal",
+      "url_original": "https://www.vitepal.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_detectada",
+      "plataforma": "magento",
+      "senales": [
+        "magento: text/x-magento-init",
+        "magento: data-mage-init"
+      ]
+    },
+    {
+      "empresa_id": 44,
+      "nombre": "Parabrisas Valdovinos",
+      "url_original": "https://parabrisasvaldovinos.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 45,
+      "nombre": "Parabrisas MVP",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "sin_url_web"
+    },
+    {
+      "empresa_id": 46,
+      "nombre": "Rafolsparts",
+      "url_original": "https://www.rafolsparts.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_detectada",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ]
+    },
+    {
+      "empresa_id": 47,
+      "nombre": "Recasur",
+      "url_original": "https://tienda.recasur.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 49,
+      "nombre": "Repuestos Fresman",
+      "url_original": "https://repuestosfresman.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_no_confirmada",
+      "plataforma": "desconocida",
+      "senales": []
+    },
+    {
+      "empresa_id": 50,
+      "nombre": "Repuestos Patoil La Serena",
+      "url_original": "https://patoil.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 51,
+      "nombre": "Repuestos Peter (Talagante)",
+      "url_original": "https://repuestospeter.com/tienda/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_detectada",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ]
+    },
+    {
+      "empresa_id": 52,
+      "nombre": "Repuestos Arenas",
+      "url_original": "https://repuestosarenas.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_detectada",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ]
+    },
+    {
+      "empresa_id": 53,
+      "nombre": "Repuestos Sergio (Rancagua)",
+      "url_original": "https://www.instagram.com/repuestos.sergio/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 54,
+      "nombre": "Repuestos Tres Dobleces",
+      "url_original": "https://www.repuestostresdobleces.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_no_confirmada",
+      "plataforma": "desconocida",
+      "senales": []
+    },
+    {
+      "empresa_id": 55,
+      "nombre": "SOS Filtros",
+      "url_original": "https://sosfiltros.cl/",
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 56,
+      "nombre": "Sound Glass",
+      "url_original": "https://www.soundglass.cl/index.html",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 57,
+      "nombre": "Spiserautos",
+      "url_original": "https://www.spiserautos.com/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 58,
+      "nombre": "Super Repuestos (identidad ambigua)",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "sin_url_web"
+    },
+    {
+      "empresa_id": 59,
+      "nombre": "Titan Motors",
+      "url_original": "https://titanmotors.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 60,
+      "nombre": "Total Car",
+      "url_original": "https://totalcar.cl/",
+      "clasificacion": "Precios, sin compra web verificada",
+      "estado": "plataforma_no_confirmada",
+      "plataforma": "desconocida",
+      "senales": []
+    },
+    {
+      "empresa_id": 61,
+      "nombre": "VYRepuestos / V&R",
+      "url_original": "https://vyrepuestos.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_no_confirmada",
+      "plataforma": "desconocida",
+      "senales": []
+    },
+    {
+      "empresa_id": 62,
+      "nombre": "ZS Motor",
+      "url_original": "https://www.zsmotor.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_no_confirmada",
+      "plataforma": "desconocida",
+      "senales": []
+    },
+    {
+      "empresa_id": 63,
+      "nombre": "La Casa del Radiador / Radiadores Alternativos",
+      "url_original": "https://www.radiadoresalternativos.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_detectada",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ]
+    },
+    {
+      "empresa_id": 64,
+      "nombre": "DyH Repuestos Chile",
+      "url_original": "https://www.dyhchile.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_no_confirmada",
+      "plataforma": "desconocida",
+      "senales": []
+    },
+    {
+      "empresa_id": 65,
+      "nombre": "Noelia Repuestos Araucanía",
+      "url_original": null,
+      "clasificacion": "Canal marketplace",
+      "estado": "sin_url_web"
+    },
+    {
+      "empresa_id": 66,
+      "nombre": "Autonorte Antofagasta",
+      "url_original": "https://autonorte.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_detectada",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ]
+    },
+    {
+      "empresa_id": 67,
+      "nombre": "Central Repuestos E.I.R.L.",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "sin_url_web"
+    },
+    {
+      "empresa_id": 68,
+      "nombre": "Todotoyota La Serena",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "sin_url_web"
+    },
+    {
+      "empresa_id": 70,
+      "nombre": "Vigfor",
+      "url_original": "https://www.vigfor.biz/",
+      "clasificacion": "Canal marketplace",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 71,
+      "nombre": "AmortiguadoresK",
+      "url_original": "https://amortiguadoresk.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_no_confirmada",
+      "plataforma": "desconocida",
+      "senales": []
+    },
+    {
+      "empresa_id": 73,
+      "nombre": "Automotriz MS Premium",
+      "url_original": "https://www.automotrizmspremium.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_no_confirmada",
+      "plataforma": "desconocida",
+      "senales": []
+    },
+    {
+      "empresa_id": 74,
+      "nombre": "Realtepuestos (tal como en el Word)",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "sin_url_web"
+    },
+    {
+      "empresa_id": 75,
+      "nombre": "Global Repuestos Chile",
+      "url_original": "https://www.globalrepuestoschile.cl/",
+      "clasificacion": "Precios, sin compra web verificada",
+      "estado": "plataforma_detectada",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ]
+    },
+    {
+      "empresa_id": 76,
+      "nombre": "Globalrep (Temuco)",
+      "url_original": "https://globalrep.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 77,
+      "nombre": "Senaga",
+      "url_original": "https://senaga.cl/",
+      "clasificacion": "Precios, sin compra web verificada",
+      "estado": "plataforma_no_confirmada",
+      "plataforma": "desconocida",
+      "senales": []
+    },
+    {
+      "empresa_id": 78,
+      "nombre": "China Repuestos Pernos (identidad probable)",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "sin_url_web"
+    },
+    {
+      "empresa_id": 79,
+      "nombre": "Casa del Embrague",
+      "url_original": "https://casadelembrague.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "plataforma_detectada",
+      "plataforma": "shopify",
+      "senales": [
+        "shopify: shopify.theme",
+        "shopify: /cdn/shop/"
+      ]
+    },
+    {
+      "empresa_id": 80,
+      "nombre": "Eurocas",
+      "url_original": "https://www.eurocas.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "no_permitida_por_robots"
+    },
+    {
+      "empresa_id": 82,
+      "nombre": "Repuestos GP (Green Parts)",
+      "url_original": null,
+      "clasificacion": "Canal marketplace",
+      "estado": "sin_url_web"
+    },
+    {
+      "empresa_id": 83,
+      "nombre": "Repuestos Antares",
+      "url_original": "https://www.repuestosantares.cl/",
+      "clasificacion": "Canal marketplace",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 84,
+      "nombre": "Namura Repuestos",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "sin_url_web"
+    },
+    {
+      "empresa_id": 85,
+      "nombre": "Real Repuestos",
+      "url_original": null,
+      "clasificacion": "Canal marketplace",
+      "estado": "sin_url_web"
+    },
+    {
+      "empresa_id": 86,
+      "nombre": "Chile Parts",
+      "url_original": "https://www.chileparts.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 88,
+      "nombre": "Repuestos Don Pepe",
+      "url_original": "https://www.repuestosdonpepe.cl/",
+      "clasificacion": "Precios, sin compra web verificada",
+      "estado": "plataforma_no_confirmada",
+      "plataforma": "desconocida",
+      "senales": []
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "empresa_id": 66,
+  "fuente": "https://autonorte.cl/wp-json/wc/store/v1/products",
+  "paginas_leidas": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "total_paginas": 4,
+  "capturas": [
+    {
+      "id_captura": "94d66897-d567-44fa-9641-96afbcabacf0",
+      "inicio_utc": "2026-12-12T04:35:36.305897+00:00",
+      "empresa_id": 66,
+      "pagina": 3,
+      "productos": [
+        {
+          "empresa_id": 66,
+          "plataforma": "woocommerce",
+          "id_producto": "660",
+          "nombre": "Amortiguadores Para Toyota Hilux 2005-2015 Traseros",
+          "url": "https://autonorte.cl/producto/amortiguadores-para-toyota-hilux-2005-2015-traseros/",
+          "oferta_producto": {
+            "sku": "MLC1402020076",
+            "precio_crudo": "90000",
+            "precio": 90000,
+            "moneda": "CLP",
+            "disponible": true
+          },
+          "variantes_pendientes": false,
+          "variantes": [],
+          "metodo": "WooCommerce Store API",
+          "fuente": "https://autonorte.cl/wp-json/wc/store/v1/products?search=Toyota&per_page=3&page=3",
+          "alcance": "búsqueda Toyota por páginas; sin expandir variantes"
+        },
+        {
+          "empresa_id": 66,
+          "plataforma": "woocommerce",
+          "id_producto": "655",
+          "nombre": "Amortiguadores Para Toyota Hilux 2016-2021 Delanteros",
+          "url": "https://autonorte.cl/producto/amortiguadores-para-toyota-hilux-2016-2021-delanteros/",
+          "oferta_producto": {
+            "sku": "MLC1453036623",
+            "precio_crudo": "140000",
+            "precio": 140000,
+            "moneda": "CLP",
+            "disponible": true
+          },
+          "variantes_pendientes": false,
+          "variantes": [],
+          "metodo": "WooCommerce Store API",
+          "fuente": "https://autonorte.cl/wp-json/wc/store/v1/products?search=Toyota&per_page=3&page=3",
+          "alcance": "búsqueda Toyota por páginas; sin expandir variantes"
+        },
+        {
+          "empresa_id": 66,
+          "plataforma": "woocommerce",
+          "id_producto": "642",
+          "nombre": "Amortiguadores Para Toyota Rav4 2006-2017 Traseros",
+          "url": "https://autonorte.cl/producto/amortiguadores-para-toyota-rav4-2006-2017-traseros/",
+          "oferta_producto": {
+            "sku": "MLC1361555195",
+            "precio_crudo": "86000",
+            "precio": 86000,
+            "moneda": "CLP",
+            "disponible": true
+          },
+          "variantes_pendientes": false,
+          "variantes": [],
+          "metodo": "WooCommerce Store API",
+          "fuente": "https://autonorte.cl/wp-json/wc/store/v1/products?search=Toyota&per_page=3&page=3",
+          "alcance": "búsqueda Toyota por páginas; sin expandir variantes"
+        }
+      ]
+    },
+    {
+      "id_captura": "042d9dfb-2160-4087-94e8-752e9ac4429e",
+      "inicio_utc": "2026-12-12T04:36:05.451793+00:00",
+      "empresa_id": 66,
+      "pagina": 4,
+      "productos": [
+        {
+          "empresa_id": 66,
+          "plataforma": "woocommerce",
+          "id_producto": "633",
+          "nombre": "Amortiguadores Para Toyota Yaris 1999-2005 Traseros",
+          "url": "https://autonorte.cl/producto/amortiguadores-para-toyota-yaris-1999-2005-traseros/",
+          "oferta_producto": {
+            "sku": "MLC1361522819",
+            "precio_crudo": "68000",
+            "precio": 68000,
+            "moneda": "CLP",
+            "disponible": true
+          },
+          "variantes_pendientes": false,
+          "variantes": [],
+          "metodo": "WooCommerce Store API",
+          "fuente": "https://autonorte.cl/wp-json/wc/store/v1/products?search=Toyota&per_page=3&page=4",
+          "alcance": "búsqueda Toyota por páginas; sin expandir variantes"
+        },
+        {
+          "empresa_id": 66,
+          "plataforma": "woocommerce",
+          "id_producto": "586",
+          "nombre": "Amortiguadores Toyota Hilux 2005-2015 Delanteros Offroad",
+          "url": "https://autonorte.cl/producto/amortiguadores-toyota-hilux-2005-2015-delanteros-offroad/",
+          "oferta_producto": {
+            "sku": "MLC2199351654",
+            "precio_crudo": "228000",
+            "precio": 228000,
+            "moneda": "CLP",
+            "disponible": true
+          },
+          "variantes_pendientes": false,
+          "variantes": [],
+          "metodo": "WooCommerce Store API",
+          "fuente": "https://autonorte.cl/wp-json/wc/store/v1/products?search=Toyota&per_page=3&page=4",
+          "alcance": "búsqueda Toyota por páginas; sin expandir variantes"
+        }
+      ]
+    }
+  ],
+  "fin": false
+}

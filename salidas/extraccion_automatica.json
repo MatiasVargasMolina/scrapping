@@ -1,0 +1,1584 @@
+{
+  "resumen": {
+    "no_consultada": 62,
+    "ok": 11,
+    "error_http": 1,
+    "limitada_429": 4,
+    "sin_resultados": 1
+  },
+  "tiendas": [
+    {
+      "empresa_id": 1,
+      "nombre": "Mundo Repuestos / Refax",
+      "url_original": "https://mundorepuestos.com/",
+      "clasificacion": "Compra web y precios",
+      "estado": "no_consultada",
+      "plataforma": "desconocida",
+      "senales": [],
+      "estado_diagnostico": "plataforma_no_confirmada"
+    },
+    {
+      "empresa_id": 2,
+      "nombre": "Comauto / Mannheim",
+      "url_original": "https://comauto.cl/toyota/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 3,
+      "nombre": "Alsacia",
+      "url_original": "https://www.alsaciarepuestos.cl/",
+      "clasificacion": "Portal mayorista restringido",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 4,
+      "nombre": "Toyo",
+      "url_original": null,
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "no_consultada",
+      "estado_diagnostico": "sin_url_web"
+    },
+    {
+      "empresa_id": 5,
+      "nombre": "Autoplanet",
+      "url_original": "https://www.autoplanet.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "no_consultada",
+      "plataforma": "desconocida",
+      "senales": [],
+      "estado_diagnostico": "plataforma_no_confirmada"
+    },
+    {
+      "empresa_id": 6,
+      "nombre": "Repuestodo",
+      "url_original": "https://www.repuestodo.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "no_consultada",
+      "plataforma": "desconocida",
+      "senales": [],
+      "estado_diagnostico": "plataforma_no_confirmada"
+    },
+    {
+      "empresa_id": 7,
+      "nombre": "Repuestos Mauricio Oros",
+      "url_original": "http://www.mauriciooros.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 8,
+      "nombre": "Auto Castillo",
+      "url_original": "https://www.autocastillo.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 9,
+      "nombre": "Toyota Repuestos Multimak",
+      "url_original": null,
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "no_consultada",
+      "estado_diagnostico": "sin_url_web"
+    },
+    {
+      "empresa_id": 10,
+      "nombre": "RC Repuestos La Serena",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "no_consultada",
+      "estado_diagnostico": "sin_url_web"
+    },
+    {
+      "empresa_id": 11,
+      "nombre": "Repuestos Libertad Toyota",
+      "url_original": "https://www.repuestoslibertad.cl/sf_repuestos",
+      "clasificacion": "Precios, sin compra web verificada",
+      "estado": "no_consultada",
+      "plataforma": "desconocida",
+      "senales": [],
+      "estado_diagnostico": "plataforma_no_confirmada"
+    },
+    {
+      "empresa_id": 12,
+      "nombre": "Central Toyota",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "no_consultada",
+      "estado_diagnostico": "sin_url_web"
+    },
+    {
+      "empresa_id": 13,
+      "nombre": "Oparts",
+      "url_original": "https://oparts.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "ok",
+      "plataforma": "shopify",
+      "senales": [
+        "shopify: shopify.theme",
+        "shopify: /cdn/shop/"
+      ],
+      "estado_diagnostico": "plataforma_detectada",
+      "metodo": "Shopify Product AJAX",
+      "fuente": "https://oparts.cl/collections/toyota",
+      "alcance": "muestra de colección o búsqueda, no catálogo completo",
+      "productos": [
+        {
+          "id_producto": "9042299781356",
+          "nombre": "Juego Pastillas de Freno Toyota Hilux 2.5 2009/2015",
+          "url": "https://oparts.cl/products/juego-pastillas-de-freno-toyota-hilux-2-5-2009-2015",
+          "variantes": [
+            {
+              "id_variante": "47364596695276",
+              "sku": "8776-D1567CH",
+              "precio_crudo": 2199000,
+              "precio": 21990,
+              "moneda": "CLP",
+              "disponible": true
+            }
+          ]
+        },
+        {
+          "id_producto": "8983630119148",
+          "nombre": "Cremallera Direccion Toyota Yaris 1.5 2017/2022",
+          "url": "https://oparts.cl/products/cremallera-direccion-toyota-yaris-1-5-2017-2022",
+          "variantes": [
+            {
+              "id_variante": "47364370399468",
+              "sku": "20621582",
+              "precio_crudo": 10799000,
+              "precio": 107990,
+              "moneda": "CLP",
+              "disponible": false
+            }
+          ]
+        },
+        {
+          "id_producto": "8983626875116",
+          "nombre": "Kit Distribucion Toto Toyota Yaris 1.5 2017/2022",
+          "url": "https://oparts.cl/products/kit-distribucion-toto-toyota-yaris-1-5-2017-2022",
+          "variantes": [
+            {
+              "id_variante": "47364619534572",
+              "sku": "9959174",
+              "precio_crudo": 8199000,
+              "precio": 81990,
+              "moneda": "CLP",
+              "disponible": false
+            }
+          ]
+        }
+      ],
+      "id_captura": "454cffb8-a460-4a7e-9fdb-13dda5319f25",
+      "inicio_utc": "2026-12-12T04:24:33.629391+00:00"
+    },
+    {
+      "empresa_id": 14,
+      "nombre": "Repuestos Líder Chile",
+      "url_original": "https://www.repuestoslider.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 16,
+      "nombre": "Repuesto Center",
+      "url_original": "https://repuestocenter.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "no_consultada",
+      "detalle": "The read operation timed out",
+      "estado_diagnostico": "error_conexion"
+    },
+    {
+      "empresa_id": 18,
+      "nombre": "Repstock",
+      "url_original": "https://repstock.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "no_consultada",
+      "estado_diagnostico": "pausada"
+    },
+    {
+      "empresa_id": 19,
+      "nombre": "Alejandra Vegan Spa (identidad probable)",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "no_consultada",
+      "estado_diagnostico": "sin_url_web"
+    },
+    {
+      "empresa_id": 20,
+      "nombre": "Alicom Llantas",
+      "url_original": "https://www.facebook.com/366047103416833/",
+      "clasificacion": "Precios, sin compra web verificada",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 22,
+      "nombre": "AutoStock",
+      "url_original": "https://autostock.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "ok",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ],
+      "estado_diagnostico": "plataforma_detectada",
+      "metodo": "WooCommerce Store API",
+      "fuente": "https://autostock.cl/wp-json/wc/store/v1/products",
+      "alcance": "búsqueda Toyota por páginas; sin expandir variantes",
+      "paginas_leidas": [
+        1,
+        2
+      ],
+      "total_paginas": 24,
+      "productos": [
+        {
+          "id_producto": "10922",
+          "nombre": "OPTICO DERECHO TOYOTA COROLLA 2004-2008",
+          "url": "https://autostock.cl/producto/optico-derecho-12/",
+          "tipo": "simple",
+          "sku": "T13350066",
+          "precio_crudo": "0",
+          "precio": 0,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "10966",
+          "nombre": "CAPOT TOYOTA YARIS 2014-2018",
+          "url": "https://autostock.cl/producto/capot-14/",
+          "tipo": "simple",
+          "sku": "T08000051",
+          "precio_crudo": "0",
+          "precio": 0,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "10962",
+          "nombre": "CAPOT TOYOTA YARIS SPORT 2006-2011",
+          "url": "https://autostock.cl/producto/capot-13/",
+          "tipo": "simple",
+          "sku": "T08000045",
+          "precio_crudo": "0",
+          "precio": 0,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "10959",
+          "nombre": "RADIADOR TOYOTA YARIS 2014-2017",
+          "url": "https://autostock.cl/producto/radiador-87/",
+          "tipo": "simple",
+          "sku": "T01200050",
+          "precio_crudo": "0",
+          "precio": 0,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "10943",
+          "nombre": "RADIADOR TOYOTA YARIS 2006-2015",
+          "url": "https://autostock.cl/producto/radiador-86/",
+          "tipo": "simple",
+          "sku": "T01200045",
+          "precio_crudo": "0",
+          "precio": 0,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "10934",
+          "nombre": "RADIADOR TOYOTA YARIS 1999-2005",
+          "url": "https://autostock.cl/producto/radiador-85/",
+          "tipo": "simple",
+          "sku": "T01200040",
+          "precio_crudo": "0",
+          "precio": 0,
+          "moneda": "CLP",
+          "disponible": true
+        }
+      ],
+      "id_captura": "3a341ecd-b59f-48e2-9895-e217233bdf8a",
+      "inicio_utc": "2026-12-12T04:32:49.326487+00:00"
+    },
+    {
+      "empresa_id": 23,
+      "nombre": "Boliche del Repuesto",
+      "url_original": "https://www.boliche.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "error_http",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ],
+      "estado_diagnostico": "plataforma_detectada",
+      "http": 404
+    },
+    {
+      "empresa_id": 24,
+      "nombre": "Repuestos BYC SpA (El Bosque)",
+      "url_original": "https://www.repuestosbyc.cl/collections",
+      "clasificacion": "Compra web y precios",
+      "estado": "limitada_429",
+      "plataforma": "shopify",
+      "senales": [
+        "shopify: shopify.theme",
+        "shopify: /cdn/shop/"
+      ],
+      "estado_diagnostico": "plataforma_detectada",
+      "http": 429,
+      "url_error": "https://www.repuestosbyc.cl/search?q=Toyota&type=product",
+      "retry_after": "60"
+    },
+    {
+      "empresa_id": 25,
+      "nombre": "Camont",
+      "url_original": "https://camont.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "sin_resultados",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ],
+      "estado_diagnostico": "plataforma_detectada",
+      "metodo": "WooCommerce Store API",
+      "alcance": "búsqueda Toyota, primera página; sin expandir variantes",
+      "total_paginas": 0,
+      "productos": []
+    },
+    {
+      "empresa_id": 26,
+      "nombre": "Casa de Repuestos Chile",
+      "url_original": "https://casaderepuestos.cl/aceites-y-lubricantes",
+      "clasificacion": "Compra web y precios",
+      "estado": "no_consultada",
+      "estado_diagnostico": "no_permitida_por_robots"
+    },
+    {
+      "empresa_id": 27,
+      "nombre": "Comercial Alizer / Repuestos Alizer",
+      "url_original": "https://comercialalizer.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "limitada_429",
+      "plataforma": "shopify",
+      "senales": [
+        "shopify: shopify.theme",
+        "shopify: /cdn/shop/"
+      ],
+      "estado_diagnostico": "plataforma_detectada",
+      "http": 429,
+      "url_error": "https://comercialalizer.cl/search?q=Toyota&type=product",
+      "retry_after": "60"
+    },
+    {
+      "empresa_id": 28,
+      "nombre": "CR Diésel",
+      "url_original": "https://www.crdiesel.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "ok",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ],
+      "estado_diagnostico": "plataforma_detectada",
+      "metodo": "WooCommerce Store API",
+      "fuente": "https://www.crdiesel.cl/wp-json/wc/store/v1/products",
+      "alcance": "búsqueda Toyota por páginas; sin expandir variantes",
+      "paginas_leidas": [
+        1,
+        2
+      ],
+      "total_paginas": 34,
+      "productos": [
+        {
+          "id_producto": "19312",
+          "nombre": "Sensor CKP Toyota Hilux / Hiace 2.5 | 90919-05025",
+          "url": "https://www.crdiesel.cl/producto/sensor-de-ciguenal-ckp-toyota-hiace-hilux-2-5-90919-05025/",
+          "tipo": "simple",
+          "sku": "0903014",
+          "precio_crudo": "20055",
+          "precio": 20055,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "19349",
+          "nombre": "Sensor de cigüeñal CKP Toyota Hilux 2.4 / 2.8 Echlin | 90919-05073",
+          "url": "https://www.crdiesel.cl/producto/sensor-de-posicion-del-ciguenal-ckp-echlin-toyota-hilux-2-4-2-8-referencia-90919-05073/",
+          "tipo": "simple",
+          "sku": "0903013",
+          "precio_crudo": "14179",
+          "precio": 14179,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "18840",
+          "nombre": "Culata Toyota Hilux Hiace 2.5 2KD-FTV KUN25 KUN35",
+          "url": "https://www.crdiesel.cl/producto/culata-toyota-hilux-2-5-2kd-ftv/",
+          "tipo": "simple",
+          "sku": "0203000",
+          "precio_crudo": "294900",
+          "precio": 294900,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "18786",
+          "nombre": "Culata Toyota Hilux 2.4 2.8 1GD 2GD 2016–2022 | 11101-11160",
+          "url": "https://www.crdiesel.cl/producto/culata-toyota-hilux-2-4-2-8-1gd-2gd-2016-2022-11101-11160/",
+          "tipo": "simple",
+          "sku": "0203011",
+          "precio_crudo": "445370",
+          "precio": 445370,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "18630",
+          "nombre": "Válvula reguladora de presión (SCV) Toyota RAV4 / Isuzu serie N 3.0 / Hino 500 / Hyundai HD65 / Chevrolet Nkr Código 294200-0370 Alternativa",
+          "url": "https://www.crdiesel.cl/producto/valvula-reguladora-de-presion-scv-toyota-rav4-isuzu-serie-n-3-0-hino-500-hyundai-hd65-chevrolet-nkr-codigo-294200-0370-alternativa/",
+          "tipo": "simple",
+          "sku": "1412009",
+          "precio_crudo": "60000",
+          "precio": 60000,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "17785",
+          "nombre": "Válvula reguladora de presión (SCV) Corta Toyota Hilux – RAV4 Código 294200-0300 / 04226-0L030 Kanso",
+          "url": "https://www.crdiesel.cl/producto/valvula-reguladora-de-presion-scv-corta-toyota-hilux-rav4-codigo-294200-0300-04226-0l030-kanso/",
+          "tipo": "simple",
+          "sku": "1412082",
+          "precio_crudo": "59900",
+          "precio": 59900,
+          "moneda": "CLP",
+          "disponible": true
+        }
+      ],
+      "id_captura": "d1ada818-5aeb-446c-b348-db23ff3d7953",
+      "inicio_utc": "2026-12-12T04:32:54.567968+00:00"
+    },
+    {
+      "empresa_id": 29,
+      "nombre": "CYR Motors",
+      "url_original": "https://repuestoscyr.cl/",
+      "clasificacion": "Canal marketplace",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 30,
+      "nombre": "DH Repuestos",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "no_consultada",
+      "estado_diagnostico": "sin_url_web"
+    },
+    {
+      "empresa_id": 32,
+      "nombre": "ENE MAS Parabrisas",
+      "url_original": "https://www.enemasparabrisas.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 33,
+      "nombre": "Full Parabrisas",
+      "url_original": "https://fullparabrisas.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "ok",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ],
+      "estado_diagnostico": "plataforma_detectada",
+      "metodo": "WooCommerce Store API",
+      "fuente": "https://fullparabrisas.cl/wp-json/wc/store/v1/products",
+      "alcance": "búsqueda Toyota por páginas; sin expandir variantes",
+      "paginas_leidas": [
+        1,
+        2
+      ],
+      "total_paginas": 34,
+      "productos": [
+        {
+          "id_producto": "22875",
+          "nombre": "VIDRIO HOMOLOGADO PUERTA TRASERA IZQUIERDA TOYOTA LAND CRUISER PRADO 2002- 2009| FUYAO",
+          "url": "https://fullparabrisas.cl/producto/vidrio-homologado-puerta-trasera-izquierda-toyota-land-cruiser-prado-2002-2009-fuyao/",
+          "tipo": "simple",
+          "sku": null,
+          "precio_crudo": "98300",
+          "precio": 98300,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "22675",
+          "nombre": "PARABRISAS HOMOLOGADO TOYOTA HILUX 2005 –  2015 | FUYAO",
+          "url": "https://fullparabrisas.cl/producto/parabrisas-homologado-toyota-hilux-2005-2015-fuyao/",
+          "tipo": "simple",
+          "sku": null,
+          "precio_crudo": "118300",
+          "precio": 118300,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "22655",
+          "nombre": "VIDRIO HOMOLOGADO PRIVACE PUERTA TRASERA IZQUIERDA TOYOTA RAV 4 2013- 2018| FUYAO",
+          "url": "https://fullparabrisas.cl/producto/producto/",
+          "tipo": "simple",
+          "sku": null,
+          "precio_crudo": "91300",
+          "precio": 91300,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "22435",
+          "nombre": "VIDRIO HOMOLOGADO PUERTA DELANTERA  DERECHA TOYOTA COROLLA 2009-2015 | FUYAO",
+          "url": "https://fullparabrisas.cl/producto/vidrio-homologado-puerta-delantera-derecha-toyota-corolla-2009-2015-fuyao/",
+          "tipo": "simple",
+          "sku": null,
+          "precio_crudo": "68300",
+          "precio": 68300,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "22263",
+          "nombre": "VIDRIO HOMOLOGADO PUERTA DELANTERA IZQUIERDA TOYOTA AURIS 2012-2018 | FUYAO",
+          "url": "https://fullparabrisas.cl/producto/vidrio-homologado-puerta-delantera-izquierda-toyota-auris-2012-2018-fuyao/",
+          "tipo": "simple",
+          "sku": null,
+          "precio_crudo": "68300",
+          "precio": 68300,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "21997",
+          "nombre": "PARABRISAS HOMOLOGADO TOYOTA YARIS SPORT 2006-2012 | FUYAO",
+          "url": "https://fullparabrisas.cl/producto/parabrisas-homologado-toyota-yaris-sport-2006-2012-fuyao/",
+          "tipo": "simple",
+          "sku": null,
+          "precio_crudo": "118300",
+          "precio": 118300,
+          "moneda": "CLP",
+          "disponible": true
+        }
+      ],
+      "id_captura": "a6b24ce3-c18c-4a4f-b089-981ef74a5583",
+      "inicio_utc": "2026-12-12T04:33:01.715572+00:00"
+    },
+    {
+      "empresa_id": 34,
+      "nombre": "Go Motors",
+      "url_original": "https://gomotors.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "limitada_429",
+      "plataforma": "shopify",
+      "senales": [
+        "shopify: shopify.theme",
+        "shopify: /cdn/shop/"
+      ],
+      "estado_diagnostico": "plataforma_detectada",
+      "http": 429,
+      "url_error": "https://gomotors.cl/search?q=Toyota&type=product",
+      "retry_after": "60"
+    },
+    {
+      "empresa_id": 35,
+      "nombre": "Gomatex",
+      "url_original": "https://www.gomatex.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "no_consultada",
+      "estado_diagnostico": "no_permitida_por_robots"
+    },
+    {
+      "empresa_id": 36,
+      "nombre": "Henry Parabrisas",
+      "url_original": "https://henryparabrisas.my.canva.site/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 37,
+      "nombre": "Importadora de Repuestos Brasil / IMBRA",
+      "url_original": "https://www.imbra.cl/",
+      "clasificacion": "Portal mayorista restringido",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 38,
+      "nombre": "Itzaglass Motors",
+      "url_original": "https://www.facebook.com/107680835092576/",
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 39,
+      "nombre": "OK Repuestos (identidad ambigua)",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "no_consultada",
+      "estado_diagnostico": "sin_url_web"
+    },
+    {
+      "empresa_id": 40,
+      "nombre": "Parabrisas BYG",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "no_consultada",
+      "estado_diagnostico": "sin_url_web"
+    },
+    {
+      "empresa_id": 41,
+      "nombre": "Parabrisas en Línea",
+      "url_original": "https://parabrisasenlinea.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 42,
+      "nombre": "Parabrisas La Oferta",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "no_consultada",
+      "estado_diagnostico": "sin_url_web"
+    },
+    {
+      "empresa_id": 43,
+      "nombre": "Vitepal",
+      "url_original": "https://www.vitepal.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "ok",
+      "plataforma": "magento",
+      "senales": [
+        "magento: text/x-magento-init",
+        "magento: data-mage-init"
+      ],
+      "estado_diagnostico": "plataforma_detectada",
+      "metodo": "Magento GraphQL",
+      "fuente": "https://www.vitepal.cl/graphql",
+      "alcance": "búsqueda Toyota, primera página",
+      "productos": [
+        {
+          "name": "Thule KIT TOYOTA AVENSIS 03- 1405",
+          "sku": "7313020024677",
+          "url_key": "thule-kit-toyota-avensis-03-1405",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "final_price": {
+                "value": 79990,
+                "currency": "CLP"
+              }
+            },
+            "maximum_price": {
+              "final_price": {
+                "value": 79990,
+                "currency": "CLP"
+              }
+            }
+          }
+        },
+        {
+          "name": "Thule KIT TOYOTA DUET, 98- 1133",
+          "sku": "7313021211335",
+          "url_key": "thule-kit-toyota-duet-98-1133",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "final_price": {
+                "value": 79990,
+                "currency": "CLP"
+              }
+            },
+            "maximum_price": {
+              "final_price": {
+                "value": 79990,
+                "currency": "CLP"
+              }
+            }
+          }
+        },
+        {
+          "name": "THULE KIT TOYOTA RAV4 05 -1385",
+          "sku": "7313020054896",
+          "url_key": "thule-kit-toyota-rav4-05-1385",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "final_price": {
+                "value": 79990,
+                "currency": "CLP"
+              }
+            },
+            "maximum_price": {
+              "final_price": {
+                "value": 79990,
+                "currency": "CLP"
+              }
+            }
+          }
+        }
+      ],
+      "id_captura": "9f62de01-2f05-4b55-b9a0-f2ab9778a0c5",
+      "inicio_utc": "2026-12-12T04:24:51.779014+00:00"
+    },
+    {
+      "empresa_id": 44,
+      "nombre": "Parabrisas Valdovinos",
+      "url_original": "https://parabrisasvaldovinos.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 45,
+      "nombre": "Parabrisas MVP",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "no_consultada",
+      "estado_diagnostico": "sin_url_web"
+    },
+    {
+      "empresa_id": 46,
+      "nombre": "Rafolsparts",
+      "url_original": "https://www.rafolsparts.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "ok",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ],
+      "estado_diagnostico": "plataforma_detectada",
+      "metodo": "WooCommerce Store API",
+      "fuente": "https://www.rafolsparts.cl/wp-json/wc/store/v1/products",
+      "alcance": "búsqueda Toyota por páginas; sin expandir variantes",
+      "paginas_leidas": [
+        1,
+        2
+      ],
+      "total_paginas": 26,
+      "productos": [
+        {
+          "id_producto": "8172",
+          "nombre": "módulo de control de alarma Toyota Hilux 89730-0K103",
+          "url": "https://www.rafolsparts.cl/producto/modulo-de-control-de-alarma-toyota-hilux-89730-0k103/",
+          "tipo": "simple",
+          "sku": null,
+          "precio_crudo": "23800",
+          "precio": 23800,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "8170",
+          "nombre": "Módulo 88650-0K120 Toyota Hilux 2.5",
+          "url": "https://www.rafolsparts.cl/producto/modulo-88650-0k120-toyota-hilux-2-5/",
+          "tipo": "simple",
+          "sku": null,
+          "precio_crudo": "23800",
+          "precio": 23800,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "8168",
+          "nombre": "módulo de control de aire acondicionado Toyota 88650-0K120",
+          "url": "https://www.rafolsparts.cl/producto/modulo-de-control-de-aire-acondicionado-original-toyota-88650-0k120/",
+          "tipo": "simple",
+          "sku": null,
+          "precio_crudo": "23800",
+          "precio": 23800,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "8166",
+          "nombre": "Modulo De Bujias Toyota Hilux Revo 2016-2023",
+          "url": "https://www.rafolsparts.cl/producto/modulo-de-bujias-toyota-hilux-revo-2016-2023/",
+          "tipo": "simple",
+          "sku": null,
+          "precio_crudo": "90000",
+          "precio": 90000,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "8162",
+          "nombre": "Driver de Inyectores Toyota Denso 89871-25010",
+          "url": "https://www.rafolsparts.cl/producto/driver-de-inyectores-toyota-denso-89871-25010/",
+          "tipo": "simple",
+          "sku": null,
+          "precio_crudo": "100000",
+          "precio": 100000,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "8160",
+          "nombre": "Caja De Fusible Interior Toyota Hilux Revo 2016-2023 89221-0K051.",
+          "url": "https://www.rafolsparts.cl/producto/caja-de-fusible-interior-toyota-hilux-revo-2016-2023-89221-0k051/",
+          "tipo": "simple",
+          "sku": null,
+          "precio_crudo": "180000",
+          "precio": 180000,
+          "moneda": "CLP",
+          "disponible": true
+        }
+      ],
+      "id_captura": "0b3f0771-0d2e-4d5f-bfcb-e7a2e8ffe69a",
+      "inicio_utc": "2026-12-12T04:33:06.900040+00:00"
+    },
+    {
+      "empresa_id": 47,
+      "nombre": "Recasur",
+      "url_original": "https://tienda.recasur.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 49,
+      "nombre": "Repuestos Fresman",
+      "url_original": "https://repuestosfresman.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "no_consultada",
+      "plataforma": "desconocida",
+      "senales": [],
+      "estado_diagnostico": "plataforma_no_confirmada"
+    },
+    {
+      "empresa_id": 50,
+      "nombre": "Repuestos Patoil La Serena",
+      "url_original": "https://patoil.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 51,
+      "nombre": "Repuestos Peter (Talagante)",
+      "url_original": "https://repuestospeter.com/tienda/",
+      "clasificacion": "Compra web y precios",
+      "estado": "ok",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ],
+      "estado_diagnostico": "plataforma_detectada",
+      "metodo": "WooCommerce Store API",
+      "fuente": "https://repuestospeter.com/wp-json/wc/store/v1/products",
+      "alcance": "búsqueda Toyota por páginas; sin expandir variantes",
+      "paginas_leidas": [
+        1,
+        2
+      ],
+      "total_paginas": 36,
+      "productos": [
+        {
+          "id_producto": "10285",
+          "nombre": "Kit de embrague para Toyota Urban Cruiser 1.3 desde 2010 a 2017 VALEO",
+          "url": "https://repuestospeter.com/tienda/embrague/kit-embrague/kit-de-embrague-para-toyota-urban-cruiser-1-3-desde-2010-a-2017-valeo/",
+          "tipo": "simple",
+          "sku": "00090276966+stphid",
+          "precio_crudo": "122900",
+          "precio": 122900,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "9994",
+          "nombre": "Maza de rueda para Toyota Urban Cruiser 1.3 desde 2010 a 2016",
+          "url": "https://repuestospeter.com/tienda/direccion/maza-rueda/toyota-urban-cruiser-1-3-desde-2010-a-2016/",
+          "tipo": "variable",
+          "sku": "REFAX-9959331",
+          "precio_crudo": "19900",
+          "precio": 19900,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "9481",
+          "nombre": "Kit de embrague para Toyota Yaris 1.5 Sport 2NRFE desde 2017 a 2024 EXEDY Original",
+          "url": "https://repuestospeter.com/tienda/embrague/kit-embrague/toyota-yaris-1-5-sport-2nrfe-exedy/",
+          "tipo": "simple",
+          "sku": "ty10634",
+          "precio_crudo": "101990",
+          "precio": 101990,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "9480",
+          "nombre": "Kit de embrague para Toyota Hilux 2.5 desde 2005 a 2013 Motor 2KD Diesel 4×2 y 4×4 EXEDY",
+          "url": "https://repuestospeter.com/tienda/embrague/kit-embrague/toyota-hilux-2-5-motor-2kd-diesel-4x2-4x4-exedy/",
+          "tipo": "simple",
+          "sku": "000902720-3-1",
+          "precio_crudo": "285900",
+          "precio": 285900,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "9477",
+          "nombre": "Kit de embrague para Toyota Hilux 3.0 desde 2012 a 2015 Diesel 4×4 Motor 1KD EXEDY",
+          "url": "https://repuestospeter.com/tienda/embrague/kit-embrague/toyota-hilux-3-0-diesel-4x4-motor-1kd-exedy/",
+          "tipo": "simple",
+          "sku": "9951349-1-1",
+          "precio_crudo": "285900",
+          "precio": 285900,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "9476",
+          "nombre": "Kit de embrague para Toyota Hilux 3.0 desde 2012 a 2015 Diesel 4×4 Motor 1KD",
+          "url": "https://repuestospeter.com/tienda/embrague/kit-embrague/toyota-hilux-3-0-diesel-4x4-motor-1kd-valeo/",
+          "tipo": "simple",
+          "sku": "9951349-1",
+          "precio_crudo": "159900",
+          "precio": 159900,
+          "moneda": "CLP",
+          "disponible": true
+        }
+      ],
+      "id_captura": "48dd0486-7109-400d-a94d-561d4828d987",
+      "inicio_utc": "2026-12-12T04:31:31.233734+00:00"
+    },
+    {
+      "empresa_id": 52,
+      "nombre": "Repuestos Arenas",
+      "url_original": "https://repuestosarenas.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "ok",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ],
+      "estado_diagnostico": "plataforma_detectada",
+      "metodo": "WooCommerce Store API",
+      "fuente": "https://repuestosarenas.cl/wp-json/wc/store/v1/products",
+      "alcance": "búsqueda Toyota por páginas; sin expandir variantes",
+      "paginas_leidas": [
+        1,
+        2
+      ],
+      "total_paginas": 74,
+      "productos": [
+        {
+          "id_producto": "20369",
+          "nombre": "CORONA + PIÑON TRASERO PARA TOYOTA HILUX 2.4CC AÑOS 2016 A 2024",
+          "url": "https://repuestosarenas.cl/producto/corona-pinon-trasero-para-toyota-hilux-2-4cc-anos-2016-a-2024/",
+          "tipo": "simple",
+          "sku": "9971631",
+          "precio_crudo": "134990",
+          "precio": 134990,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "20319",
+          "nombre": "BIELETA DELANTERA (PAR) TOYOTA HILUX 2.5CC 3.0CC 2.4CC DIESEL AÑOS 05/20",
+          "url": "https://repuestosarenas.cl/producto/bieleta-delantera-par-toyota-hilux-2-5cc-3-0cc-2-4cc-diesel-anos-05-20/",
+          "tipo": "simple",
+          "sku": "0014455 + 0015156",
+          "precio_crudo": "33990",
+          "precio": 33990,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "20298",
+          "nombre": "MAZA RUEDA DELANTERA TOYOTA HILUX 2.4CC 4X4 2GD-FTV GUN125 AÑOS 16/24",
+          "url": "https://repuestosarenas.cl/producto/maza-rueda-delantera-toyota-hilux-2-4cc-4x4-2gd-ftv-gun125-anos-16-24/",
+          "tipo": "simple",
+          "sku": "9953752",
+          "precio_crudo": "37990",
+          "precio": 37990,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "20259",
+          "nombre": "MANILLA PORTALON NEGRA P/CAMARA TOYOTA HILUX AÑOS 16/24",
+          "url": "https://repuestosarenas.cl/producto/manilla-portalon-negra-p-camara-toyota-hilux-anos-16-24/",
+          "tipo": "simple",
+          "sku": "9973911",
+          "precio_crudo": "26990",
+          "precio": 26990,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "20255",
+          "nombre": "MANILLA PORTALON CROMADA P/CAMARA TOYOTA HILUX AÑOS 16/24",
+          "url": "https://repuestosarenas.cl/producto/manilla-portalon-cromada-p-camara-toyota-hilux-anos-16-24/",
+          "tipo": "simple",
+          "sku": "9973910",
+          "precio_crudo": "28990",
+          "precio": 28990,
+          "moneda": "CLP",
+          "disponible": false
+        },
+        {
+          "id_producto": "20217",
+          "nombre": "BOMBA AGUA TOYOTA HILUX 2.4CC 2GD-FTV / 2.8CC 1GD-FTV AÑOS 16/20",
+          "url": "https://repuestosarenas.cl/producto/bomba-agua-toyota-hilux-2-4cc-2gd-ftv-2-8cc-1gd-ftv-anos-16-20/",
+          "tipo": "simple",
+          "sku": "9968145",
+          "precio_crudo": "75990",
+          "precio": 75990,
+          "moneda": "CLP",
+          "disponible": true
+        }
+      ],
+      "id_captura": "2c8f2377-b685-407b-bde6-99f6a800bc20",
+      "inicio_utc": "2026-12-12T04:33:12.553643+00:00"
+    },
+    {
+      "empresa_id": 53,
+      "nombre": "Repuestos Sergio (Rancagua)",
+      "url_original": "https://www.instagram.com/repuestos.sergio/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 54,
+      "nombre": "Repuestos Tres Dobleces",
+      "url_original": "https://www.repuestostresdobleces.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "no_consultada",
+      "plataforma": "desconocida",
+      "senales": [],
+      "estado_diagnostico": "plataforma_no_confirmada"
+    },
+    {
+      "empresa_id": 55,
+      "nombre": "SOS Filtros",
+      "url_original": "https://sosfiltros.cl/",
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 56,
+      "nombre": "Sound Glass",
+      "url_original": "https://www.soundglass.cl/index.html",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 57,
+      "nombre": "Spiserautos",
+      "url_original": "https://www.spiserautos.com/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 58,
+      "nombre": "Super Repuestos (identidad ambigua)",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "no_consultada",
+      "estado_diagnostico": "sin_url_web"
+    },
+    {
+      "empresa_id": 59,
+      "nombre": "Titan Motors",
+      "url_original": "https://titanmotors.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 60,
+      "nombre": "Total Car",
+      "url_original": "https://totalcar.cl/",
+      "clasificacion": "Precios, sin compra web verificada",
+      "estado": "no_consultada",
+      "plataforma": "desconocida",
+      "senales": [],
+      "estado_diagnostico": "plataforma_no_confirmada"
+    },
+    {
+      "empresa_id": 61,
+      "nombre": "VYRepuestos / V&R",
+      "url_original": "https://vyrepuestos.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "no_consultada",
+      "plataforma": "desconocida",
+      "senales": [],
+      "estado_diagnostico": "plataforma_no_confirmada"
+    },
+    {
+      "empresa_id": 62,
+      "nombre": "ZS Motor",
+      "url_original": "https://www.zsmotor.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "no_consultada",
+      "plataforma": "desconocida",
+      "senales": [],
+      "estado_diagnostico": "plataforma_no_confirmada"
+    },
+    {
+      "empresa_id": 63,
+      "nombre": "La Casa del Radiador / Radiadores Alternativos",
+      "url_original": "https://www.radiadoresalternativos.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "ok",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ],
+      "estado_diagnostico": "plataforma_detectada",
+      "metodo": "WooCommerce Store API",
+      "fuente": "https://www.radiadoresalternativos.cl/wp-json/wc/store/v1/products",
+      "alcance": "búsqueda Toyota por páginas; sin expandir variantes",
+      "paginas_leidas": [
+        1,
+        2
+      ],
+      "total_paginas": 19,
+      "productos": [
+        {
+          "id_producto": "21009",
+          "nombre": "Electroventilador Toyota Corolla 1.3 1988 al 1992",
+          "url": "https://www.radiadoresalternativos.cl/producto/electroventilador-toyota-corolla-1-3-1988-al-1992/",
+          "tipo": "simple",
+          "sku": "2831",
+          "precio_crudo": "51990",
+          "precio": 51990,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "20979",
+          "nombre": "Electroventilador Toyota Corolla 1.6 2002 al 2008",
+          "url": "https://www.radiadoresalternativos.cl/producto/electroventilador-toyota-corolla-1-6-2002-al-2008/",
+          "tipo": "simple",
+          "sku": "2858",
+          "precio_crudo": "64989",
+          "precio": 64989,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "20967",
+          "nombre": "Electroventilador Toyota Tercel 1.5 1995 al 1999",
+          "url": "https://www.radiadoresalternativos.cl/producto/electroventilador-toyota-tercel-1-5-1995-al-1999/",
+          "tipo": "simple",
+          "sku": "2855",
+          "precio_crudo": "51990",
+          "precio": 51990,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "20961",
+          "nombre": "Electroventilador Toyota Yaris y Funcargo 1998 al 2005",
+          "url": "https://www.radiadoresalternativos.cl/producto/electroventilador-toyota-yaris-y-funcargo-1998-al-2005/",
+          "tipo": "simple",
+          "sku": "2856",
+          "precio_crudo": "63990",
+          "precio": 63990,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "20881",
+          "nombre": "Intercooler Toyota Hilux 2009 al 2011",
+          "url": "https://www.radiadoresalternativos.cl/producto/intercooler-toyota-hilux-2009-al-2011/",
+          "tipo": "simple",
+          "sku": "CRTY423003",
+          "precio_crudo": "91991",
+          "precio": 91991,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "20865",
+          "nombre": "Intercooler Toyota Hilux 2016 al 2024",
+          "url": "https://www.radiadoresalternativos.cl/producto/intercooler-toyota-hilux-2016-al-2024/",
+          "tipo": "simple",
+          "sku": "CRTY433013",
+          "precio_crudo": "96990",
+          "precio": 96990,
+          "moneda": "CLP",
+          "disponible": false
+        }
+      ],
+      "id_captura": "1d0fed8e-418e-40a3-9dbd-78974288c3bd",
+      "inicio_utc": "2026-12-12T04:33:18.158487+00:00"
+    },
+    {
+      "empresa_id": 64,
+      "nombre": "DyH Repuestos Chile",
+      "url_original": "https://www.dyhchile.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "no_consultada",
+      "plataforma": "desconocida",
+      "senales": [],
+      "estado_diagnostico": "plataforma_no_confirmada"
+    },
+    {
+      "empresa_id": 65,
+      "nombre": "Noelia Repuestos Araucanía",
+      "url_original": null,
+      "clasificacion": "Canal marketplace",
+      "estado": "no_consultada",
+      "estado_diagnostico": "sin_url_web"
+    },
+    {
+      "empresa_id": 66,
+      "nombre": "Autonorte Antofagasta",
+      "url_original": "https://autonorte.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "ok",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ],
+      "estado_diagnostico": "plataforma_detectada",
+      "metodo": "WooCommerce Store API",
+      "fuente": "https://autonorte.cl/wp-json/wc/store/v1/products",
+      "alcance": "búsqueda Toyota por páginas; sin expandir variantes",
+      "paginas_leidas": [
+        1,
+        2
+      ],
+      "total_paginas": 4,
+      "productos": [
+        {
+          "id_producto": "1934",
+          "nombre": "Homocinetica Caja Para Toyota Yaris 1.5 2014-2021",
+          "url": "https://autonorte.cl/producto/homocinetica-caja-para-toyota-yaris-1-5-2014-2021/",
+          "tipo": "simple",
+          "sku": "MLC1361561459",
+          "precio_crudo": "30000",
+          "precio": 30000,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "1930",
+          "nombre": "Homocinetica Caja Para Toyota Yaris 2006-2013",
+          "url": "https://autonorte.cl/producto/homocinetica-caja-para-toyota-yaris-2006-2013/",
+          "tipo": "simple",
+          "sku": "MLC1361583157",
+          "precio_crudo": "27000",
+          "precio": 27000,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "1638",
+          "nombre": "Radiador Condensador Para Toyota Rav4 2013-2018",
+          "url": "https://autonorte.cl/producto/radiador-condensador-para-toyota-rav4-2013-2018/",
+          "tipo": "simple",
+          "sku": "MLC1361270547",
+          "precio_crudo": "66000",
+          "precio": 66000,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "1050",
+          "nombre": "Radiador Para Toyota Corolla 2002-2008",
+          "url": "https://autonorte.cl/producto/radiador-para-toyota-corolla-2002-2008/",
+          "tipo": "simple",
+          "sku": "MLC1361619079",
+          "precio_crudo": "55000",
+          "precio": 55000,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "1046",
+          "nombre": "Radiador Para Toyota Hilux 2.4 2.8 2016-2020",
+          "url": "https://autonorte.cl/producto/radiador-para-toyota-hilux-2-4-2-8-2016-2020/",
+          "tipo": "simple",
+          "sku": "MLC2164813570",
+          "precio_crudo": "76000",
+          "precio": 76000,
+          "moneda": "CLP",
+          "disponible": true
+        },
+        {
+          "id_producto": "665",
+          "nombre": "Amortiguadores Para Toyota Hilux 2005-2015 Delanteros",
+          "url": "https://autonorte.cl/producto/amortiguadores-para-toyota-hilux-2005-2015-delanteros/",
+          "tipo": "simple",
+          "sku": "MLC1361568531",
+          "precio_crudo": "130000",
+          "precio": 130000,
+          "moneda": "CLP",
+          "disponible": true
+        }
+      ],
+      "id_captura": "e7700664-4e82-4b13-830f-51259ccf10fb",
+      "inicio_utc": "2026-12-12T04:33:25.297799+00:00"
+    },
+    {
+      "empresa_id": 67,
+      "nombre": "Central Repuestos E.I.R.L.",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "no_consultada",
+      "estado_diagnostico": "sin_url_web"
+    },
+    {
+      "empresa_id": 68,
+      "nombre": "Todotoyota La Serena",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "no_consultada",
+      "estado_diagnostico": "sin_url_web"
+    },
+    {
+      "empresa_id": 70,
+      "nombre": "Vigfor",
+      "url_original": "https://www.vigfor.biz/",
+      "clasificacion": "Canal marketplace",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 71,
+      "nombre": "AmortiguadoresK",
+      "url_original": "https://amortiguadoresk.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "no_consultada",
+      "plataforma": "desconocida",
+      "senales": [],
+      "estado_diagnostico": "plataforma_no_confirmada"
+    },
+    {
+      "empresa_id": 73,
+      "nombre": "Automotriz MS Premium",
+      "url_original": "https://www.automotrizmspremium.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "no_consultada",
+      "plataforma": "desconocida",
+      "senales": [],
+      "estado_diagnostico": "plataforma_no_confirmada"
+    },
+    {
+      "empresa_id": 74,
+      "nombre": "Realtepuestos (tal como en el Word)",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "no_consultada",
+      "estado_diagnostico": "sin_url_web"
+    },
+    {
+      "empresa_id": 75,
+      "nombre": "Global Repuestos Chile",
+      "url_original": "https://www.globalrepuestoschile.cl/",
+      "clasificacion": "Precios, sin compra web verificada",
+      "estado": "ok",
+      "plataforma": "woocommerce",
+      "senales": [
+        "woocommerce: /wp-content/plugins/woocommerce/"
+      ],
+      "estado_diagnostico": "plataforma_detectada",
+      "metodo": "WooCommerce Store API",
+      "fuente": "https://www.globalrepuestoschile.cl/wp-json/wc/store/v1/products",
+      "alcance": "búsqueda Toyota por páginas; sin expandir variantes",
+      "paginas_leidas": [
+        1,
+        2
+      ],
+      "total_paginas": 54,
+      "productos": [
+        {
+          "id_producto": "18340",
+          "nombre": "BALATAS PARA TOYOTA HILUX VI, VII Y VIII 1997-2015",
+          "url": "https://www.globalrepuestoschile.cl/product/balatas-para-toyota-hilux-vi-vii-y-viii-1997-2015/",
+          "tipo": "simple",
+          "sku": "04495-0K020-3-1-1",
+          "precio_crudo": "34000",
+          "precio": 34000,
+          "moneda": "CLP",
+          "disponible": false
+        },
+        {
+          "id_producto": "18329",
+          "nombre": "BALATAS PARA TOYOTA FORTUNER 3.0 2006-2007",
+          "url": "https://www.globalrepuestoschile.cl/product/balatas-para-toyota-fortuner-3-0-2006-2007/",
+          "tipo": "simple",
+          "sku": "04495-0K020-3-1",
+          "precio_crudo": "34000",
+          "precio": 34000,
+          "moneda": "CLP",
+          "disponible": false
+        },
+        {
+          "id_producto": "18274",
+          "nombre": "PARACHOQUE DELANTERO PARA TOYOTA YARIS ECO SEDAN 2003-2005",
+          "url": "https://www.globalrepuestoschile.cl/product/parachoque-delantero-para-toyota-yaris-eco-sedan-2003-2005/",
+          "tipo": "simple",
+          "sku": "52119-52220-3",
+          "precio_crudo": "63000",
+          "precio": 63000,
+          "moneda": "CLP",
+          "disponible": false
+        },
+        {
+          "id_producto": "18171",
+          "nombre": "PASTILLAS DE FRENO DELANTERAS DE CERAMICA PARA TOYOTA YARIS 2014-2022",
+          "url": "https://www.globalrepuestoschile.cl/product/pastillas-de-freno-delanteras-de-ceramica-para-toyota-yaris-2014-2022/",
+          "tipo": "simple",
+          "sku": "04465-0D150-2-1-1",
+          "precio_crudo": "23000",
+          "precio": 23000,
+          "moneda": "CLP",
+          "disponible": false
+        },
+        {
+          "id_producto": "18169",
+          "nombre": "PASTILLAS DE FRENO DELANTERAS STP PARA TOYOTA YARIS 2014-2022",
+          "url": "https://www.globalrepuestoschile.cl/product/pastillas-de-freno-delanteras-stp-para-toyota-yaris-2014-2022/",
+          "tipo": "simple",
+          "sku": "04465-0D150-2-1",
+          "precio_crudo": "14000",
+          "precio": 14000,
+          "moneda": "CLP",
+          "disponible": false
+        },
+        {
+          "id_producto": "18166",
+          "nombre": "PASTILLAS DE FRENO DELANTERAS KOREANAS PARA TOYOTA YARIS 2014-2022",
+          "url": "https://www.globalrepuestoschile.cl/product/pastillas-de-freno-delanteras-koreanas-para-toyota-yaris-2014-2022/",
+          "tipo": "simple",
+          "sku": "04465-0D150-2",
+          "precio_crudo": "22000",
+          "precio": 22000,
+          "moneda": "CLP",
+          "disponible": false
+        }
+      ],
+      "id_captura": "873c7f00-417b-4ef7-8f05-6ae731158794",
+      "inicio_utc": "2026-12-12T04:33:32.607401+00:00"
+    },
+    {
+      "empresa_id": 76,
+      "nombre": "Globalrep (Temuco)",
+      "url_original": "https://globalrep.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 77,
+      "nombre": "Senaga",
+      "url_original": "https://senaga.cl/",
+      "clasificacion": "Precios, sin compra web verificada",
+      "estado": "no_consultada",
+      "plataforma": "desconocida",
+      "senales": [],
+      "estado_diagnostico": "plataforma_no_confirmada"
+    },
+    {
+      "empresa_id": 78,
+      "nombre": "China Repuestos Pernos (identidad probable)",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "no_consultada",
+      "estado_diagnostico": "sin_url_web"
+    },
+    {
+      "empresa_id": 79,
+      "nombre": "Casa del Embrague",
+      "url_original": "https://casadelembrague.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "limitada_429",
+      "plataforma": "shopify",
+      "senales": [
+        "shopify: shopify.theme",
+        "shopify: /cdn/shop/"
+      ],
+      "estado_diagnostico": "plataforma_detectada",
+      "http": 429,
+      "url_error": "https://casadelembrague.cl/search?q=Toyota&type=product",
+      "retry_after": "60"
+    },
+    {
+      "empresa_id": 80,
+      "nombre": "Eurocas",
+      "url_original": "https://www.eurocas.cl/",
+      "clasificacion": "Compra web y precios",
+      "estado": "no_consultada",
+      "estado_diagnostico": "no_permitida_por_robots"
+    },
+    {
+      "empresa_id": 82,
+      "nombre": "Repuestos GP (Green Parts)",
+      "url_original": null,
+      "clasificacion": "Canal marketplace",
+      "estado": "no_consultada",
+      "estado_diagnostico": "sin_url_web"
+    },
+    {
+      "empresa_id": 83,
+      "nombre": "Repuestos Antares",
+      "url_original": "https://www.repuestosantares.cl/",
+      "clasificacion": "Canal marketplace",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 84,
+      "nombre": "Namura Repuestos",
+      "url_original": null,
+      "clasificacion": "Sin web propia o solo contacto",
+      "estado": "no_consultada",
+      "estado_diagnostico": "sin_url_web"
+    },
+    {
+      "empresa_id": 85,
+      "nombre": "Real Repuestos",
+      "url_original": null,
+      "clasificacion": "Canal marketplace",
+      "estado": "no_consultada",
+      "estado_diagnostico": "sin_url_web"
+    },
+    {
+      "empresa_id": 86,
+      "nombre": "Chile Parts",
+      "url_original": "https://www.chileparts.cl/",
+      "clasificacion": "Cotización, sin precio observado",
+      "estado": "no_consultada",
+      "estado_diagnostico": "fuera_del_alcance_del_catalogo"
+    },
+    {
+      "empresa_id": 88,
+      "nombre": "Repuestos Don Pepe",
+      "url_original": "https://www.repuestosdonpepe.cl/",
+      "clasificacion": "Precios, sin compra web verificada",
+      "estado": "no_consultada",
+      "plataforma": "desconocida",
+      "senales": [],
+      "estado_diagnostico": "plataforma_no_confirmada"
+    }
+  ]
+}
