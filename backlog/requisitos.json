@@ -1,0 +1,52 @@
+[
+  {
+    "id": "REQ-001",
+    "prioridad": "P0",
+    "titulo": "Crear issues automáticamente a partir de requisitos versionados",
+    "criterios": [
+      "Definir un identificador estable y criterios de aceptación por requisito.",
+      "Sincronizar al integrar cambios en main y permitir ejecución manual.",
+      "Evitar duplicados en reintentos y respetar issues cerrados."
+    ]
+  },
+  {
+    "id": "REQ-002",
+    "prioridad": "P0",
+    "titulo": "Organizar el código en un paquete Python por responsabilidades",
+    "criterios": [
+      "Separar dominio, aplicación, infraestructura, comandos y pruebas.",
+      "Conservar los flujos de extracción, importación y exportación.",
+      "Documentar instalación y equivalencias de comandos para PowerShell."
+    ]
+  },
+  {
+    "id": "REQ-003",
+    "prioridad": "P0",
+    "titulo": "Unificar la conexión SQLite y verificar la persistencia del catálogo",
+    "criterios": [
+      "Configurar la ruta y abrir la base compartida en lectura o escritura según la operación.",
+      "Inicializar el esquema y conservar el historial existente.",
+      "Probar importación repetida, integridad y reversión ante fallos sobre bases temporales."
+    ]
+  },
+  {
+    "id": "REQ-004",
+    "prioridad": "P1",
+    "titulo": "Calcular y explicar la afinidad entre dos árboles de etiquetas",
+    "criterios": [
+      "Definir la representación del árbol y el tratamiento del orden y las repeticiones.",
+      "Exponer métricas de etiquetas, relaciones y rutas con pesos configurables.",
+      "Probar árboles idénticos, reordenados y distintos, y documentar límites y calibración."
+    ]
+  },
+  {
+    "id": "REQ-005",
+    "prioridad": "P2",
+    "titulo": "Exponer la configuración del scraping desde la API",
+    "criterios": [
+      "Definir el contrato de consulta y ejecución por tienda.",
+      "Validar parámetros de búsqueda, paginación y espera con límites por fuente.",
+      "Probar el contrato sin realizar peticiones a tiendas reales."
+    ]
+  }
+]
