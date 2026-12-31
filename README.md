@@ -1,6 +1,6 @@
 # Catálogo de repuestos
 
-Herramienta de Python para detectar tiendas, extraer muestras de Shopify, WooCommerce y Magento, guardar precios en SQLite y comparar jerarquías de etiquetas. La entrada actual es el comando `catalogo`. La [API HTTP](https://github.com/MatiasVargasMolina/scrapping/issues/5) sigue en el backlog.
+Herramienta de Python para detectar tiendas, extraer muestras de Shopify, WooCommerce y Magento, guardar precios en SQLite y comparar jerarquías de etiquetas. La [API DOM](docs/dom.md) permite reutilizar reglas sobre HTML estático. La [configuración de consultas en línea por tienda](https://github.com/MatiasVargasMolina/scrapping/issues/5) sigue en el backlog.
 
 ## Primer uso en Windows
 
@@ -8,15 +8,23 @@ Usa Python 3.10 o superior. Abre PowerShell en la raíz del proyecto. Estos coma
 
 ```powershell
 py -3 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -e .
+.\.venv\Scripts\python.exe -m pip install -e '.[test]'
 .\.venv\Scripts\catalogo.exe --help
 .\.venv\Scripts\catalogo.exe afinidad ejemplos/a.json ejemplos/b.json
 .\.venv\Scripts\python.exe -m unittest discover -s tests
 ```
 
-En Linux y macOS usa `python3 -m venv .venv`, `source .venv/bin/activate` y `python -m pip install -e .`. La aplicación solo usa la biblioteca estándar en tiempo de ejecución.
+En Linux y macOS usa `python3 -m venv .venv`, `source .venv/bin/activate` y `python -m pip install -e '.[test]'`. La instalación incluye lxml para el HTML, FastAPI, Pydantic y Uvicorn para la API y HTTPX para las pruebas.
 
 En los ejemplos siguientes, `catalogo` equivale a `.\.venv\Scripts\catalogo.exe` en Windows o `python -m catalogo` con el entorno activo.
+
+## Comparar dos páginas HTML
+
+```powershell
+.\.venv\Scripts\catalogo.exe comparar_html ejemplos/dom/referencia.html ejemplos/dom/nueva.html
+```
+
+Para probar la selección automática del extractor, consulta la [demostración de la API](docs/dom.md). Se incluyen dos documentos de ejemplo, reglas de extracción y una prueba de lectura del resultado desde SQLite.
 
 ## Cargar muestras sin consultar tiendas
 
@@ -40,6 +48,7 @@ El paquete sigue una arquitectura por capas en un único proyecto instalable con
 
 ```text
 src/catalogo/
+├── api.py                    # Endpoints de comparación y extracción DOM
 ├── cli.py                    # Comandos y validación de argumentos
 ├── configuracion.py          # Rutas de trabajo
 ├── dominio/                  # Afinidad, detección, planificación y normalización

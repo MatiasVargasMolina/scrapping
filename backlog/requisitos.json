@@ -48,5 +48,35 @@
       "Validar parámetros de búsqueda, paginación y espera con límites por fuente.",
       "Probar el contrato sin realizar peticiones a tiendas reales."
     ]
+  },
+  {
+    "id": "REQ-006",
+    "prioridad": "P0",
+    "titulo": "Comparar dos páginas HTML como árboles DOM",
+    "criterios": [
+      "Transformar HTML estático en árboles ordenados de etiquetas sin incluir texto ni scripts.",
+      "Devolver métricas de etiquetas, relaciones, rutas y orden con pesos configurables.",
+      "Probar cambios de contenido, estructura y orden sin consultar tiendas."
+    ]
+  },
+  {
+    "id": "REQ-007",
+    "prioridad": "P0",
+    "titulo": "Reutilizar extractores según la afinidad DOM y validar los productos",
+    "criterios": [
+      "Registrar en SQLite plantillas y reglas verificadas sobre HTML de ejemplo.",
+      "Comparar una página nueva y explicar la selección, el umbral y los casos ambiguos.",
+      "Validar SKU, nombre y precio antes de guardar resultados y abstenerse si la regla falla."
+    ]
+  },
+  {
+    "id": "REQ-008",
+    "prioridad": "P1",
+    "titulo": "Exponer la comparación y extracción adaptativa por HTTP",
+    "criterios": [
+      "Recibir dos documentos HTML para compararlos y admitir una página nueva contra las plantillas guardadas.",
+      "Exponer registro, consulta y ejecución con parámetros validados y ejemplos de PowerShell.",
+      "Comprobar el flujo de extremo a extremo sin solicitar páginas externas."
+    ]
   }
 ]

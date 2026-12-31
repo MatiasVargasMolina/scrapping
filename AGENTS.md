@@ -9,5 +9,5 @@
 
 ## Desarrollo
 
-- Instala con `python -m pip install -e .` y comprueba con `python -m unittest discover -s tests` y `python scripts/sincronizar_backlog.py --validar`.
+- Instala con `python -m pip install -e '.[test]'` y comprueba con `python -m unittest discover -s tests` y `python scripts/sincronizar_backlog.py --validar`.
 - Usa datos sintéticos o copias temporales para pruebas. Evita consultar tiendas reales y escribir en la base de trabajo durante las pruebas.

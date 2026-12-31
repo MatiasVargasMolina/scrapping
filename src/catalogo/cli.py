@@ -51,6 +51,16 @@ def _afinidad(a, b, pesos):
     _json(comparar_arboles(*arboles, pesos=pesos))
 
 
+def _comparar_html(a, b, pesos):
+    from catalogo.aplicacion.adaptativo import comparar_html
+
+    _json(
+        comparar_html(
+            a.read_text(encoding="utf-8-sig"), b.read_text(encoding="utf-8-sig"), pesos
+        )
+    )
+
+
 def _shopify(url):
     productos = []
     for ficha in islice(extraer_shopify.listar_fichas(url), 5):
@@ -163,6 +173,19 @@ def main(argv=None):
         default=(1, 1, 1),
         metavar=("ETIQUETAS", "RELACIONES", "RUTAS"),
         help="Pesos relativos (1 1 1).",
+    )
+
+    sub = registrar(
+        "comparar_html", _comparar_html, "Comparar dos archivos HTML estáticos."
+    )
+    sub.add_argument("a", type=Path)
+    sub.add_argument("b", type=Path)
+    sub.add_argument(
+        "--pesos",
+        type=float,
+        nargs=4,
+        default=(1, 1, 1, 1),
+        metavar=("ETIQUETAS", "RELACIONES", "RUTAS", "ORDEN"),
     )
 
     opciones = vars(parser.parse_args(argv))

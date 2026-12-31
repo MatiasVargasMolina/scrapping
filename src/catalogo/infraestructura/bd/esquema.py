@@ -54,4 +54,19 @@ CREATE TABLE IF NOT EXISTS fichas_captura (
     ficha_json TEXT NOT NULL,
     PRIMARY KEY (id_captura, empresa_id, id_producto)
 );
+
+CREATE TABLE IF NOT EXISTS plantillas_dom (
+    nombre TEXT PRIMARY KEY NOT NULL,
+    arbol_json TEXT NOT NULL,
+    reglas_json TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS resultados_dom (
+    id INTEGER PRIMARY KEY,
+    plantilla TEXT NOT NULL REFERENCES plantillas_dom (nombre),
+    empresa_id INTEGER NOT NULL,
+    productos_json TEXT NOT NULL,
+    metricas_json TEXT NOT NULL,
+    fecha TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ', 'now'))
+);
 """
