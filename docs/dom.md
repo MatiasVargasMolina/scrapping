@@ -2,6 +2,8 @@
 
 La API recibe texto HTML de dos páginas o compara una página con una biblioteca de referencias verificadas. El primer ejemplo usa una página de filtros y lubricantes como referencia y otra de frenos como destino. La segunda añade un pie de página. El proceso calcula la afinidad, comprueba los campos de las tarjetas y guarda únicamente las extracciones aceptadas.
 
+Para inferir selectores sin una referencia previa o corregir un precio ambiguo, consulta la [guía de revisión humana](hibrido.md).
+
 ## Probar en Windows
 
 Abre PowerShell en la raíz del repositorio. Si ya tienes `.venv`, omite la primera línea. Instala la versión actual e inicia el servidor con una base independiente del catálogo de trabajo.

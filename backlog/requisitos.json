@@ -78,5 +78,25 @@
       "Exponer registro, consulta y ejecución con parámetros validados y ejemplos de PowerShell.",
       "Comprobar el flujo de extremo a extremo sin solicitar páginas externas."
     ]
+  },
+  {
+    "id": "REQ-009",
+    "prioridad": "P1",
+    "titulo": "Detectar tarjetas repetidas y proponer selectores desde el DOM",
+    "criterios": [
+      "Inferir tarjeta, SKU, nombre y precio en CLP sin reglas previas.",
+      "Mostrar evidencia y una vista previa validada con los mismos controles del extractor.",
+      "Distinguir casos claros de estructuras ambiguas, incompletas o sin evidencia suficiente."
+    ]
+  },
+  {
+    "id": "REQ-010",
+    "prioridad": "P1",
+    "titulo": "Combinar extracción automática y revisión humana de propuestas",
+    "criterios": [
+      "Reutilizar plantillas verificadas y automatizar únicamente propuestas inequívocas en el modo híbrido.",
+      "Permitir corregir, validar, aprobar o descartar casos dudosos sin guardar productos antes de la decisión.",
+      "Conservar plantillas aprobadas en SQLite y verificar el flujo con HTML sintético."
+    ]
   }
 ]

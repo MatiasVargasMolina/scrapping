@@ -14,7 +14,7 @@ Así quedaría un nuevo objeto en la lista.
 
 ```json
 {
-  "id": "REQ-009",
+  "id": "REQ-011",
   "prioridad": "P1",
   "titulo": "Filtrar el catálogo por tienda",
   "criterios": [
@@ -36,6 +36,6 @@ python scripts/sincronizar_backlog.py --simular
 
 El [flujo](../.github/workflows/backlog.yml) requiere GitHub Actions e Issues habilitados, acceso de lectura al código y permiso de escritura sobre issues. Usa el token temporal de GitHub y ejecuta `--crear`. Para reintentar una ejecución interrumpida, abre **Actions → Sincronizar backlog → Run workflow** y selecciona `main`. Las ejecuciones del flujo se procesan de una en una.
 
-Cada ejecución consulta las páginas de issues abiertos y cerrados. Reconoce la marca oculta `<!-- requisito:REQ-009 -->` al inicio del cuerpo o el prefijo `[REQ-009]` en el título. Conserva al menos uno y nunca recicles IDs. Los registros existentes se dejan intactos, incluso si cambias el JSON. Eliminar una entrada tampoco cierra su issue.
+Cada ejecución consulta las páginas de issues abiertos y cerrados. Reconoce la marca oculta `<!-- requisito:REQ-011 -->` al inicio del cuerpo o el prefijo `[REQ-011]` en el título. Conserva al menos uno y nunca recicles IDs. Los registros existentes se dejan intactos, incluso si cambias el JSON. Eliminar una entrada tampoco cierra su issue.
 
 Una conversación por sí sola no activa GitHub Actions. El requisito tiene que quedar registrado en el archivo y llegar a `main`. Si ya se creó el issue al conversar, conserva la marca para que el flujo lo reconozca.

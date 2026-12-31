@@ -69,4 +69,16 @@ CREATE TABLE IF NOT EXISTS resultados_dom (
     metricas_json TEXT NOT NULL,
     fecha TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ', 'now'))
 );
+
+CREATE TABLE IF NOT EXISTS revisiones_dom (
+    id INTEGER PRIMARY KEY,
+    empresa_id INTEGER NOT NULL,
+    huella TEXT NOT NULL,
+    diseno TEXT,
+    plantilla TEXT REFERENCES plantillas_dom (nombre),
+    motivo TEXT,
+    estado TEXT NOT NULL DEFAULT 'pendiente'
+        CHECK (estado IN ('pendiente', 'aprobada', 'descartada'))
+);
+CREATE INDEX IF NOT EXISTS decisiones_dom ON revisiones_dom (empresa_id, diseno, estado, id);
 """

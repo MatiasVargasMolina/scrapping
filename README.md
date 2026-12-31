@@ -18,6 +18,15 @@ En Linux y macOS usa `python3 -m venv .venv`, `source .venv/bin/activate` y `pyt
 
 En los ejemplos siguientes, `catalogo` equivale a `.\.venv\Scripts\catalogo.exe` en Windows o `python -m catalogo` con el entorno activo.
 
+## Proponer selectores y revisar productos
+
+El [modo híbrido](docs/hibrido.md) descubre tarjetas repetidas y propone selectores de SKU, nombre y precio. Se puede revisar el lote en [la interfaz local](http://127.0.0.1:8000/revision) y corregir los selectores antes de guardarlos. Activa el guardado automático para revisar solo los casos dudosos.
+
+```powershell
+$env:CATALOGO_DB = Join-Path $PWD "salidas/demo-hibrido.sqlite3"
+.\.venv\Scripts\python.exe -m uvicorn catalogo.api:app --host 127.0.0.1 --port 8000
+```
+
 ## Comparar dos páginas HTML
 
 ```powershell

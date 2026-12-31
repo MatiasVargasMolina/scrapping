@@ -29,17 +29,13 @@ def registrar(nombre, html, reglas):
     return {"nombre": nombre, "productos_validados": len(productos)}
 
 
-def extraer(
-    html, empresa_id, pesos=(1, 1, 1, 1), umbral=0.80, margen=0.05, guardar=True
-):
-    """Valida a los candidatos cercanos al máximo antes de decidir y persistir."""
+def seleccionar(raiz, arbol, referencias, pesos, umbral, margen):
+    """Evalúa las referencias disponibles sin persistir productos."""
     if not all(isfinite(x) and 0 <= x <= 1 for x in (umbral, margen)):
         raise ValueError("Umbral y margen deben estar entre 0 y 1.")
-    raiz = _cuerpo(html)
-    arbol = arbol_dom(raiz)
     candidatas = []
     reglas = {}
-    for plantilla in plantillas.listar_plantillas():
+    for plantilla in referencias:
         nombre = plantilla["nombre"]
         reglas[nombre] = plantilla["reglas"]
         metricas = comparar_dom(plantilla["arbol"], arbol, pesos)
@@ -85,13 +81,29 @@ def extraer(
         plantilla=nombre,
         productos=productos,
     )
-    if guardar:
-        metricas = {
-            k: elegida[k]
-            for k in ("etiquetas", "relaciones", "rutas", "orden", "afinidad")
-        }
-        metricas.update(respuesta["parametros"])
-        respuesta["id_resultado"] = plantillas.guardar_resultado(
-            nombre, empresa_id, productos, metricas
-        )
+    return respuesta
+
+
+def guardar_seleccion(respuesta, empresa_id):
+    nombre = respuesta["plantilla"]
+    elegida = next(c for c in respuesta["candidatas"] if c["plantilla"] == nombre)
+    metricas = {
+        k: elegida[k] for k in ("etiquetas", "relaciones", "rutas", "orden", "afinidad")
+    }
+    metricas.update(respuesta["parametros"])
+    return plantillas.guardar_resultado(
+        nombre, empresa_id, respuesta["productos"], metricas
+    )
+
+
+def extraer(
+    html, empresa_id, pesos=(1, 1, 1, 1), umbral=0.80, margen=0.05, guardar=True
+):
+    """Valida a los candidatos cercanos al máximo antes de decidir y persistir."""
+    raiz = _cuerpo(html)
+    respuesta = seleccionar(
+        raiz, arbol_dom(raiz), plantillas.listar_plantillas(), pesos, umbral, margen
+    )
+    if guardar and respuesta["estado"] == "extraido":
+        respuesta["id_resultado"] = guardar_seleccion(respuesta, empresa_id)
     return respuesta
