@@ -1,0 +1,102 @@
+[
+  {
+    "id": "REQ-001",
+    "prioridad": "P0",
+    "titulo": "Crear issues automáticamente a partir de requisitos versionados",
+    "criterios": [
+      "Definir un identificador estable y criterios de aceptación por requisito.",
+      "Sincronizar al integrar cambios en main y permitir ejecución manual.",
+      "Evitar duplicados en reintentos y respetar issues cerrados."
+    ]
+  },
+  {
+    "id": "REQ-002",
+    "prioridad": "P0",
+    "titulo": "Organizar el código en un paquete Python por responsabilidades",
+    "criterios": [
+      "Separar dominio, aplicación, infraestructura, comandos y pruebas.",
+      "Conservar los flujos de extracción, importación y exportación.",
+      "Documentar instalación y equivalencias de comandos para PowerShell."
+    ]
+  },
+  {
+    "id": "REQ-003",
+    "prioridad": "P0",
+    "titulo": "Unificar la conexión SQLite y verificar la persistencia del catálogo",
+    "criterios": [
+      "Configurar la ruta y abrir la base compartida en lectura o escritura según la operación.",
+      "Inicializar el esquema y conservar el historial existente.",
+      "Probar importación repetida, integridad y reversión ante fallos sobre bases temporales."
+    ]
+  },
+  {
+    "id": "REQ-004",
+    "prioridad": "P1",
+    "titulo": "Calcular y explicar la afinidad entre dos árboles de etiquetas",
+    "criterios": [
+      "Definir la representación del árbol y el tratamiento del orden y las repeticiones.",
+      "Exponer métricas de etiquetas, relaciones y rutas con pesos configurables.",
+      "Probar árboles idénticos, reordenados y distintos, y documentar límites y calibración."
+    ]
+  },
+  {
+    "id": "REQ-005",
+    "prioridad": "P2",
+    "titulo": "Exponer la configuración del scraping desde la API",
+    "criterios": [
+      "Definir el contrato de consulta y ejecución por tienda.",
+      "Validar parámetros de búsqueda, paginación y espera con límites por fuente.",
+      "Probar el contrato sin realizar peticiones a tiendas reales."
+    ]
+  },
+  {
+    "id": "REQ-006",
+    "prioridad": "P0",
+    "titulo": "Comparar dos páginas HTML como árboles DOM",
+    "criterios": [
+      "Transformar HTML estático en árboles ordenados de etiquetas sin incluir texto ni scripts.",
+      "Devolver métricas de etiquetas, relaciones, rutas y orden con pesos configurables.",
+      "Probar cambios de contenido, estructura y orden sin consultar tiendas."
+    ]
+  },
+  {
+    "id": "REQ-007",
+    "prioridad": "P0",
+    "titulo": "Reutilizar extractores según la afinidad DOM y validar los productos",
+    "criterios": [
+      "Registrar en SQLite plantillas y reglas verificadas sobre HTML de ejemplo.",
+      "Comparar una página nueva y explicar la selección, el umbral y los casos ambiguos.",
+      "Validar SKU, nombre y precio antes de guardar resultados y abstenerse si la regla falla."
+    ]
+  },
+  {
+    "id": "REQ-008",
+    "prioridad": "P1",
+    "titulo": "Exponer la comparación y extracción adaptativa por HTTP",
+    "criterios": [
+      "Recibir dos documentos HTML para compararlos y admitir una página nueva contra las plantillas guardadas.",
+      "Exponer registro, consulta y ejecución con parámetros validados y ejemplos de PowerShell.",
+      "Comprobar el flujo de extremo a extremo sin solicitar páginas externas."
+    ]
+  },
+  {
+    "id": "REQ-009",
+    "prioridad": "P1",
+    "titulo": "Detectar tarjetas repetidas y proponer selectores desde el DOM",
+    "criterios": [
+      "Inferir tarjeta, SKU, nombre y precio en CLP sin reglas previas.",
+      "Mostrar evidencia y una vista previa validada con los mismos controles del extractor.",
+      "Distinguir casos claros de estructuras ambiguas, incompletas o sin evidencia suficiente."
+    ]
+  },
+  {
+    "id": "REQ-010",
+    "prioridad": "P1",
+    "titulo": "Combinar extracción automática y revisión humana de propuestas",
+    "criterios": [
+      "Reutilizar plantillas verificadas y automatizar únicamente propuestas inequívocas en el modo híbrido.",
+      "Permitir corregir, validar, aprobar o descartar casos dudosos sin guardar productos antes de la decisión.",
+      "Conservar plantillas aprobadas en SQLite y verificar el flujo con HTML sintético."
+    ]
+  }
+]

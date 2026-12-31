@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisión de productos · Catálogo de repuestos</title>
+<style>
+:root{--tinta:#192d36;--gris:#556972;--linea:#d7e1e3;--verde:#08685f;--menta:#e3f5ef;--rojo:#a8332c}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font:15px/1.5 system-ui,sans-serif;color:var(--tinta);background:#f4f7f8}
+header{background:white;border-bottom:1px solid var(--linea)}
+.wrap{width:min(1140px,92%);margin:auto}
+.fila{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header .fila{min-height:74px}
+.marca,.estado,button{display:inline-flex;align-items:center;gap:9px}
+.marca{font-size:17px;letter-spacing:-.5px;font-weight:720}
+.estado{padding:6px 12px;border-radius:24px;font-size:13px;background:var(--menta);color:var(--verde);font-weight:600}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(28px,3.3vw,40px);line-height:1.16;letter-spacing:-1.3px;margin:42px 0 8px}
+h2{font-size:20px;letter-spacing:-.45px}
+h3{font-size:16px}
+p,small{color:var(--gris)}
+small{font-size:13px}
+fieldset{padding:0;margin:28px 0 48px;border:0;min-width:0}
+.paneles{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(320px,1fr);align-items:start;gap:22px}
+.revisando .paneles{grid-template-columns:minmax(310px,2fr) minmax(0,3fr)}
+.panel{background:white;border-radius:16px;border:1px solid var(--linea);padding:26px;min-width:0;box-shadow:0 3px 5px #12323d04}
+.espacio{margin-top:20px}
+label{display:block;font-weight:600;font-size:14px}
+input,textarea,button{font:inherit;border:1px solid #b7c8cd;border-radius:8px;background:white;color:var(--tinta);padding:10px 13px}
+input,textarea{width:100%;display:block;margin-top:7px;font-weight:400;min-width:0}
+input:read-only{background:#f4f7f8}
+textarea,#reglas input,code{font-family:ui-monospace,Consolas,monospace}
+textarea{resize:vertical;background:#f8fafb;line-height:1.6;font-size:14px;min-height:180px;height:clamp(225px,31vh,380px);tab-size:2}
+textarea::placeholder{color:#6c7e86}
+.revisando textarea{height:390px}
+button{cursor:pointer;font-weight:600;font-size:14px;justify-content:center;min-height:42px;transition:background .15s}
+button:hover:enabled{background:#f2f7f7}
+button:disabled{cursor:not-allowed;opacity:.5}
+button.primario{color:white;background:var(--verde);border-color:var(--verde);padding-inline:19px}
+button.primario:enabled:hover{background:#04564d}
+button.descartar{color:var(--rojo);border-color:transparent}
+button.descartar:hover:enabled{background:#fff1ef}
+:focus-visible{outline:3px solid #2a968e;outline-offset:3px}
+#origen{align-items:end}
+#opcion{display:flex;align-items:center;gap:10px;cursor:pointer}
+#auto{width:18px;height:18px;accent-color:var(--verde);margin:0}
+#guardados{margin:0 0 20px}
+#origen label{max-width:155px}
+#origen input{height:43px}
+#ejemplo{overflow:hidden}
+.ilustracion{display:block;background:#e1f2ee;margin:-26px -26px 22px;padding:18px}
+.ilustracion svg{display:block;width:100%;height:150px}
+#ejemplo p{margin-top:10px}
+#cargar{width:100%;margin-top:20px;border-color:#aad3cb;color:var(--verde)}
+#ayuda{margin-top:14px;font-size:14px}
+#reglas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.aviso{padding:14px 16px;border-radius:9px;background:#fff5dc;color:#73460e;font-size:14px;overflow-wrap:anywhere}
+.aviso.alta{background:var(--menta);color:var(--verde)}
+ul{margin:5px 0 0;padding-left:18px}
+.separador{padding-top:20px;border-top:1px solid var(--linea);margin-top:22px}
+.tabla{margin-top:12px;max-height:300px;overflow:auto;border:1px solid var(--linea);border-radius:9px}
+table{border-collapse:collapse;width:100%;text-align:left;font-size:14px}
+th,td{padding:10px 12px;overflow-wrap:anywhere}
+th{background:#f3f7f8;color:var(--gris);position:sticky;top:0;font-size:13px}
+td{border-top:1px solid var(--linea)}
+th:last-child,td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+#mensaje{margin-top:16px;font-size:14px;color:var(--verde);overflow-wrap:anywhere}
+#mensaje.error{color:var(--rojo);padding:12px;background:#fff1ef;border-radius:8px}
+#resumen{overflow-wrap:anywhere;margin:8px 0 18px}
+#fin{max-width:740px;margin:30px auto}
+@media(max-width:850px){
+  .paneles,.revisando .paneles{grid-template-columns:minmax(0,1fr)}
+  .panel{padding:20px}
+  .ilustracion{margin:-20px -20px 18px}
+  .ilustracion svg{height:120px}
+  h1{margin-top:28px}
+  .revisando textarea{height:190px}
+}
+@media(max-width:520px){
+  header .fila{padding-block:12px;gap:6px}
+  .marca{font-size:15px}
+  header .estado{font-size:12px;padding:4px 9px}
+  .panel{padding:16px}
+  .ilustracion{margin:-16px -16px 16px}
+  #origen label{max-width:100%}
+  #origen>*,#acciones>*{width:100%}
+  #acciones{flex-direction:column-reverse}
+  textarea,input,#reglas input{font-size:16px}
+  td,th{padding:9px 6px}
+  .tabla table{font-size:13px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap fila">
+    <span class="marca">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+        <rect width="36" height="36" rx="10" fill="#08685f"/>
+        <path d="M7 13 18 7l11 6-11 6z" fill="#fff"/>
+        <path d="m8 18 10 5.5L28 18M8 23l10 5.5L28 23" fill="none" stroke="#99e5cc" stroke-width="2" stroke-linejoin="round"/>
+      </svg>
+      Catálogo de repuestos
+    </span>
+    <span class="estado" id="modo">Aprobación manual</span>
+  </div>
+</header>
+<main class="wrap">
+  <h1>Revisión de productos</h1>
+  <p id="bajada">Analiza una página de la tienda y verifica los productos antes de guardarlos.</p>
+  <fieldset id="tarea" aria-label="Revisión de extracción">
+    <div class="paneles">
+      <section class="panel">
+        <div class="fila">
+          <h2>Documento de origen</h2>
+          <input type="file" id="archivo" accept=".html,.htm,text/html" hidden>
+          <button id="abrir">
+            <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M10 13V2M5 7l5-5 5 5M2 12v5h16v-5"/>
+            </svg>
+            Abrir archivo
+          </button>
+        </div>
+        <label class="espacio" for="html">Código HTML</label>
+        <textarea id="html" placeholder="Pega el HTML aquí o abre un archivo .html…" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
+        <div class="fila" style="margin-top:7px">
+          <small>Máximo 1.000.000 de caracteres</small>
+          <small id="contador">0 caracteres</small>
+        </div>
+        <label class="espacio" id="opcion">
+          <input type="checkbox" id="auto">
+          Guardar automáticamente los casos claros y revisar solo las dudas
+        </label>
+        <div class="fila espacio" id="origen">
+          <label>ID de empresa
+            <input type="number" id="empresa" min="1" max="9007199254740991" required placeholder="Ej. 31" inputmode="numeric">
+          </label>
+          <button class="primario" id="analizar">Analizar HTML <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+      <aside id="pendiente" class="panel" hidden>
+        <h2 id="retomar"></h2>
+        <p class="espacio">Abre el mismo archivo HTML que inició la revisión. La empresa se recuperará automáticamente al verificar el documento.</p>
+        <button id="salir" class="espacio">Iniciar otra revisión</button>
+      </aside>
+      <aside id="ejemplo" class="panel">
+        <div class="ilustracion">
+          <svg viewBox="0 0 340 156" fill="none" aria-hidden="true">
+            <path d="M170 38v24M84 78V62h172v16" stroke="#499584" stroke-width="2"/>
+            <rect x="107" y="3" width="126" height="38" rx="8" fill="#08685f"/>
+            <text x="170" y="27" font-size="15" fill="white" text-anchor="middle" font-family="monospace">&lt;main&gt;</text>
+            <circle cx="170" cy="62" r="4" fill="#08685f"/>
+            <g id="tarjeta">
+              <rect x="14" y="78" width="140" height="74" rx="10" fill="white" stroke="#add5ca"/>
+              <rect x="27" y="91" width="42" height="48" rx="6" fill="#dff1ec"/>
+              <circle cx="48" cy="115" r="13" stroke="#459688" stroke-width="5"/>
+              <circle cx="48" cy="115" r="5" fill="#08685f"/>
+              <path d="M82 99h57M82 113h32" stroke="#9dbbb8" stroke-width="6" stroke-linecap="round"/>
+              <path d="M82 132h42" stroke="#137965" stroke-width="6" stroke-linecap="round"/>
+            </g>
+            <use href="#tarjeta" x="172"/>
+          </svg>
+        </div>
+        <h2>Prueba con dos repuestos</h2>
+        <p>El ejemplo incluye dos precios por producto. Revisa que la extracción tome el precio vigente y omita el anterior.</p>
+        <button id="cargar">Cargar ejemplo</button>
+      </aside>
+      <section id="propuesta" class="panel" hidden>
+        <div class="fila">
+          <h2 id="titulo" tabindex="-1">Selectores de extracción</h2>
+          <span class="estado" id="numero"></span>
+        </div>
+        <div class="aviso espacio" id="aviso">
+          <strong id="confianza"></strong>
+          <ul id="motivos"></ul>
+        </div>
+        <p id="ayuda">Usa una etiqueta como <code>h2</code> o una clase como <code>.precio</code> en cada campo.</p>
+        <div id="reglas" class="espacio">
+          <label>Tarjeta<input id="r-tarjeta" placeholder=".producto" maxlength="100" required></label>
+          <label>SKU<input id="r-sku" placeholder=".sku" maxlength="100" required></label>
+          <label>Nombre<input id="r-nombre" placeholder="h2" maxlength="100" required></label>
+          <label>Precio<input id="r-precio" placeholder=".precio" maxlength="100" required></label>
+        </div>
+        <div class="fila separador">
+          <h3 id="vista">Vista previa</h3>
+          <button id="validar">Validar selectores</button>
+        </div>
+        <div id="tabla" class="tabla" hidden>
+          <table aria-labelledby="vista">
+            <thead><tr><th>SKU</th><th>Producto</th><th>Precio CLP</th></tr></thead>
+            <tbody id="productos"></tbody>
+          </table>
+        </div>
+        <p id="indicacion" style="margin-top:10px"></p>
+        <label class="separador">Nombre de la plantilla
+          <input id="nombre" required maxlength="64" pattern="[A-Za-z0-9][A-Za-z0-9_\-]{0,63}" placeholder="repuestos-frenos" title="Empieza con una letra o número. Usa solo letras sin tildes, números, guiones o guiones bajos.">
+        </label>
+        <div class="fila espacio" id="acciones">
+          <button id="descartar" class="descartar">Descartar revisión</button>
+          <button id="aprobar" class="primario" disabled>Aprobar y guardar</button>
+        </div>
+      </section>
+    </div>
+  </fieldset>
+  <section id="fin" class="panel" hidden>
+    <h2 tabindex="-1" id="resultado"></h2>
+    <p id="resumen"></p>
+    <div class="tabla" id="guardados" hidden>
+      <table aria-label="Productos guardados">
+        <thead><tr><th>SKU</th><th>Producto</th><th>Precio CLP</th></tr></thead>
+        <tbody id="filasGuardadas"></tbody>
+      </table>
+    </div>
+    <button id="nueva" class="primario">Nueva revisión</button>
+  </section>
+  <p id="mensaje" role="status" aria-live="polite" tabindex="-1"></p>
+</main>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const fuente = $("html"), empresa = $("empresa"), nombre = $("nombre");
+const campos = ["tarjeta", "sku", "nombre", "precio"];
+const moneda = new Intl.NumberFormat("es-CL", {style:"currency", currency:"CLP"});
+const introduccion = $("bajada").textContent;
+const muestra = `<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Repuestos para frenos</title></head>
+<body>
+  <main>
+    <article class="producto destacado">
+      <h2>Pastillas de freno</h2>
+      <span class="sku">PF-22</span>
+      <s class="anterior">$19.990</s>
+      <b class="precio">$12.900</b>
+    </article>
+    <article class="producto">
+      <h2>Disco de freno</h2>
+      <span class="sku">DF-17</span>
+      <s class="anterior">$29.990</s>
+      <b class="precio">CLP 25990</b>
+    </article>
+  </main>
+  <footer>Precios con IVA incluido</footer>
+</body>
+</html>`;
+
+let revision = null, validacion = null, original = null;
+let pendiente = new URLSearchParams(location.search).get("id");
+$("auto").onchange = () => {
+  $("modo").textContent = $("auto").checked ? "Modo híbrido" : "Aprobación manual";
+  $("analizar").textContent = $("auto").checked ? "Procesar en modo híbrido →" : "Analizar HTML →";
+};
+if (pendiente !== null) {
+  $("opcion").hidden = true;
+  $("ejemplo").hidden = empresa.parentElement.hidden = true;
+  $("pendiente").hidden = false;
+  $("bajada").textContent = "Retoma una revisión pendiente de la tienda.";
+  if (/^[1-9][0-9]*$/.test(pendiente) && Number.isSafeInteger(Number(pendiente))) {
+    $("retomar").textContent = "Revisión #" + pendiente;
+  } else {
+    $("retomar").textContent = "ID de revisión inválido";
+    $("analizar").disabled = true;
+  }
+}
+$("salir").onclick = () => location.assign("/revision");
+const reglas = () => Object.fromEntries(campos.map(c => [c, $("r-" + c).value.trim()]));
+const ruta = accion => "/dom/revisiones/" + revision.id + "/" + accion;
+
+function mensaje(texto = "", error = false) {
+  $("mensaje").textContent = texto;
+  $("mensaje").classList.toggle("error", error);
+  if (error) $("mensaje").focus();
+}
+
+async function ejecutar(estado, operacion) {
+  if ($("tarea").disabled) return;
+  $("tarea").disabled = true;
+  $("tarea").setAttribute("aria-busy", "true");
+  mensaje(estado);
+  try {
+    await operacion();
+    mensaje();
+  } catch (error) {
+    mensaje(error.message, true);
+  } finally {
+    $("tarea").disabled = false;
+    $("tarea").removeAttribute("aria-busy");
+  }
+}
+
+async function enviar(url, datos) {
+  const opciones = {method:"POST"};
+  if (datos) {
+    opciones.headers = {"Content-Type":"application/json"};
+    opciones.body = JSON.stringify(datos);
+  }
+  let respuesta;
+  try {
+    respuesta = await fetch(url, opciones);
+  } catch {
+    throw new Error("Se perdió la conexión. Comprueba el estado de la revisión antes de reintentar.");
+  }
+  if (respuesta.status === 204) return;
+  const cuerpo = await respuesta.json().catch(() => null);
+  if (!respuesta.ok) {
+    const detalle = cuerpo?.detail;
+    if (Array.isArray(detalle)) {
+      throw new Error(detalle.map(e => {
+        const campo = e.campo ?? e.loc ?? [];
+        return [...campo.filter(c => c !== "body"), e.mensaje ?? e.msg ?? e].join(" · ");
+      }).join(" "));
+    }
+    throw new Error(detalle || "No se pudo completar la solicitud (HTTP " + respuesta.status + ").");
+  }
+  return cuerpo;
+}
+
+function contar() {
+  $("contador").textContent = fuente.value.length.toLocaleString("es-CL") + " caracteres";
+  fuente.setCustomValidity("");
+  mensaje();
+}
+fuente.oninput = () => {
+  original = null;
+  contar();
+};
+$("abrir").onclick = () => $("archivo").click();
+$("archivo").onchange = () => {
+  const archivo = $("archivo").files[0];
+  $("archivo").value = "";
+  if (!archivo) return;
+  ejecutar("Leyendo archivo…", async () => {
+    if (archivo.size > 4000000) throw new Error("El archivo supera el tamaño permitido.");
+    // El textarea normaliza los saltos de línea. Conserva la huella del archivo recibido.
+    original = await archivo.text();
+    fuente.value = original;
+    contar();
+  });
+};
+$("cargar").onclick = () => {
+  original = null;
+  fuente.value = muestra;
+  if (!empresa.value) empresa.value = "31";
+  contar();
+  $("analizar").focus();
+};
+
+function dibujarFilas(tabla, productos) {
+  tabla.replaceChildren();
+  for (const producto of productos) {
+    const fila = tabla.insertRow();
+    for (const valor of [producto.sku, producto.nombre, moneda.format(producto.precio)]) {
+      fila.insertCell().textContent = valor;
+    }
+  }
+}
+function vista(productos, indicacion) {
+  dibujarFilas($("productos"), productos);
+  $("vista").textContent = productos.length ? "Vista previa (" + productos.length + ")" : "Vista previa";
+  $("tabla").hidden = !productos.length;
+  $("indicacion").textContent = indicacion;
+}
+
+function invalidar() {
+  validacion = null;
+  $("aprobar").disabled = true;
+  vista([], "Valida los selectores para ver los productos antes de aprobar.");
+}
+$("reglas").oninput = () => {
+  invalidar();
+  mensaje();
+};
+
+$("analizar").onclick = () => {
+  fuente.setCustomValidity(fuente.value.trim() ? "" : "Pega el HTML o abre un archivo.");
+  if (!fuente.reportValidity() || (!pendiente && !empresa.reportValidity())) return;
+  const html = original ?? fuente.value;
+  ejecutar("Analizando la página…", async () => {
+    const propuesta = pendiente
+      ? await enviar("/dom/revisiones/" + pendiente + "/retomar", {html})
+      : await enviar("/dom/hibrido", {html, empresa_id:Number(empresa.value), modo:$("auto").checked ? "auto" : "revisar"});
+    if (propuesta?.estado === "extraido") {
+      const accion = propuesta.origen === "propuesta" ? "Plantilla generada" : "Plantilla reutilizada";
+      finalizar("Extracción automática", accion + " · " + propuesta.plantilla +
+        " · Resultado #" + propuesta.id_resultado, propuesta.productos);
+      return;
+    }
+    if (propuesta?.estado !== "revision" || !Number.isSafeInteger(propuesta.id_revision)) {
+      throw new Error("La API no devolvió una revisión válida.");
+    }
+    revision = {id:propuesta.id_revision, html};
+    history.replaceState(null, "", "/revision?id=" + revision.id);
+    $("pendiente").hidden = true;
+    empresa.parentElement.hidden = false;
+    empresa.value = propuesta.empresa_id ?? empresa.value;
+    $("opcion").hidden = true;
+    $("modo").textContent = "Aprobación manual";
+    $("tarea").classList.add("revisando");
+    $("propuesta").hidden = false;
+    $("ejemplo").hidden = $("abrir").hidden = $("analizar").hidden = true;
+    fuente.readOnly = empresa.readOnly = true;
+    $("bajada").textContent = "Revisa los selectores y confirma los precios. Todavía no se han guardado productos.";
+    $("numero").textContent = "Revisión #" + revision.id;
+    const alta = propuesta.confianza === "alta";
+    $("aviso").classList.toggle("alta", alta);
+    $("confianza").textContent = (alta ? "Confianza alta" : "Requiere revisión") +
+      " · " + propuesta.tarjetas + (propuesta.tarjetas === 1 ? " tarjeta" : " tarjetas");
+    $("motivos").replaceChildren();
+    for (const motivo of propuesta.motivos ?? []) {
+      const li = document.createElement("li");
+      li.textContent = motivo;
+      $("motivos").append(li);
+    }
+    for (const campo of campos) $("r-" + campo).value = propuesta.reglas?.[campo] ?? "";
+    nombre.value = propuesta.nombre_sugerido ?? "";
+    invalidar();
+    if (propuesta.productos?.length) vista(propuesta.productos, "Valida la propuesta para habilitar la aprobación.");
+    $("titulo").focus();
+  });
+};
+
+$("validar").onclick = () => {
+  for (const campo of campos) if (!$("r-" + campo).reportValidity()) return;
+  const actuales = reglas();
+  invalidar();
+  ejecutar("Validando selectores…", async () => {
+    const datos = await enviar(ruta("validar"), {html:revision.html, reglas:actuales});
+    if (!datos?.productos?.length) throw new Error("No se encontraron productos para aprobar.");
+    vista(datos.productos, "Selectores válidos. Comprueba los productos antes de aprobar.");
+    validacion = actuales;
+    $("aprobar").disabled = false;
+    $("tabla").scrollIntoView({block:"nearest"});
+  });
+};
+
+function finalizar(titulo, texto, productos = []) {
+  dibujarFilas($("filasGuardadas"), productos);
+  $("guardados").hidden = !productos.length;
+  $("tarea").hidden = true;
+  $("resultado").textContent = titulo;
+  $("resumen").textContent = texto;
+  $("bajada").textContent = "";
+  $("fin").hidden = false;
+  $("resultado").focus();
+  revision = null;
+  original = null;
+  pendiente = null;
+  history.replaceState(null, "", "/revision");
+  fuente.value = "";
+  invalidar();
+}
+$("aprobar").onclick = () => {
+  if (!validacion || JSON.stringify(validacion) !== JSON.stringify(reglas())) return invalidar();
+  if (!nombre.reportValidity()) return;
+  const datos = {html:revision.html, reglas:validacion, nombre:nombre.value};
+  ejecutar("Guardando plantilla y productos…", async () => {
+    const resultado = await enviar(ruta("aprobar"), datos);
+    if (resultado?.estado !== "aprobada") throw new Error("La API no confirmó la aprobación.");
+    finalizar("Revisión aprobada", "Plantilla " + resultado.plantilla + " · Resultado #" +
+      resultado.id_resultado + " · Productos guardados: " + resultado.productos.length, resultado.productos);
+  });
+};
+$("descartar").onclick = () => ejecutar("Descartando revisión…", async () => {
+  await enviar(ruta("descartar"));
+  finalizar("Revisión descartada", "No se guardaron productos ni una plantilla para esta revisión.");
+});
+$("nueva").onclick = () => {
+  $("fin").hidden = $("propuesta").hidden = true;
+  $("tarea").hidden = false;
+  $("opcion").hidden = false;
+  $("auto").checked = false;
+  $("auto").onchange();
+  $("tarea").classList.remove("revisando");
+  $("ejemplo").hidden = $("abrir").hidden = $("analizar").hidden = false;
+  fuente.readOnly = empresa.readOnly = false;
+  empresa.value = "";
+  $("bajada").textContent = introduccion;
+  contar();
+  fuente.focus();
+};
+</script>
+</body>
+</html>

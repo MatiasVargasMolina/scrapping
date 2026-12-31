@@ -1,0 +1,29 @@
+name: Sincronizar backlog
+
+on:
+  push:
+    branches: [main]
+    paths: [backlog/requisitos.json]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: sincronizar-backlog
+  cancel-in-progress: false
+
+jobs:
+  crear-issues:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
+        with:
+          persist-credentials: false
+      - name: Crear issues pendientes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/sincronizar_backlog.py --crear

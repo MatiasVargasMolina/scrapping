@@ -41,3 +41,9 @@ logs/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Instalación y cachés locales
+*.egg-info/
+.ruff_cache/
+*.sqlite3-*
+/salidas/
